@@ -1,0 +1,140 @@
+% Chapter 7 — working conversion from docs/pesquisa/07-cirurgias-dehn-trevo-geometria-seifert.md
+% Editorial status: not included in main.tex pending independent review of the fiber-parallel lens-space notation.
+\chapter{Dehn Surgery on the Trefoil}
+\label{ch:dehn-surgery-trefoil}
+
+\section{Peripheral conventions}
+Let $K=T(2,3)$ be the right-handed trefoil and let
+$X=S^3\setminus\operatorname{int}N(K)$ be its exterior. We use the
+preferred meridian--longitude basis $(\mu,\lambda)$ and a primitive
+slope
+\[
+  \alpha=P\mu+Q\lambda,\qquad \gcd(P,Q)=1.
+\]
+The regular Seifert fiber has peripheral slope
+\[
+  f=6\mu+\lambda.
+\]
+This slope is explicitly identified for the right-handed trefoil in
+the preferred basis by Hanselman, Rasmussen, and Watson
+(2022, p.~951)~\citep{HanselmanRasmussenWatson2022}.
+The Dehn filling $X(\alpha)$ attaches a solid torus whose meridian is
+identified with $\alpha$.
+
+For primitive classes $a\mu+b\lambda$ and $c\mu+d\lambda$ on the
+boundary torus, their minimal geometric intersection is
+\[
+  \Delta_T((a,b),(c,d))=|ad-bc|.
+\]
+Consequently the distance from the filling slope to the regular fiber is
+\[
+  \boxed{\Delta=|P-6Q|.}
+\]
+Primitivity is essential: a nonprimitive vector does not represent a
+simple essential slope.
+
+\section{The orbifold base and rational Euler number}
+For $\Delta\geq1$, Moser's surgery description gives base orbifold
+$S^2(2,3,\Delta)$, with the order-one cone point omitted when
+$\Delta=1$~\citep[Proposition~3.1]{Moser1971}. Its orbifold Euler
+characteristic is
+\[
+  \boxed{\chi_{\mathrm{orb}}
+  =\frac12+\frac13+\frac1\Delta-1
+  =\frac1\Delta-\frac16.}
+\]
+We use the Seifert convention
+\[
+  e=b-\sum_i\frac{\beta_i}{\alpha_i}.
+\]
+The normalization audited in the research record gives
+\[
+  \boxed{|e|=\frac{|P|}{6\Delta}},\qquad \Delta>0.
+\]
+The sign depends on orientation and section conventions. The classification
+of the total geometry requires the appropriate Seifert geometrization
+theorem and both $\chi_{\mathrm{orb}}$ and $e$; the sign of
+$\chi_{\mathrm{orb}}$ alone classifies only the base orbifold.
+
+\section{Base-orbifold regimes}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}r r X X@{}}
+\hline
+$\Delta$ & $\chi_{\mathrm{orb}}$ & Base type & Remark\\
+\hline
+$1$ & $5/6$ & Spherical & The order-one cone point is omitted.\\
+$2$ & $1/3$ & Spherical & $S^2(2,3,2)$.\\
+$3$ & $1/6$ & Spherical & $S^2(2,3,3)$.\\
+$4$ & $1/12$ & Spherical & $S^2(2,3,4)$.\\
+$5$ & $1/30$ & Spherical & $S^2(2,3,5)$.\\
+$6$ & $0$ & Euclidean & $S^2(2,3,6)$.\\
+$\geq7$ & $<0$ & Hyperbolic & Hyperbolic base orbifold.\\
+\hline
+\end{tabularx}
+\end{center}
+
+The case $\Delta=0$ is separate: the filling slope is parallel to the
+regular fiber and is not represented by an orbifold cone point of order
+zero. Moser's Proposition~4 identifies this filling as reducible
+~\citep[Proposition~4]{Moser1971}. The precise lens-space summands and
+their parameter conventions are deliberately not stated here until the
+orientation and meridian--longitude conventions have been independently
+reconciled.
+
+\section{Exact examples}
+For $\Delta>0$ we evaluate
+\[
+  \Delta=|P-6Q|,\qquad
+  \chi_{\mathrm{orb}}=\frac1\Delta-\frac16,\qquad
+  |e|=\frac{|P|}{6\Delta}.
+\]
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}c r r r X@{}}
+\hline
+$(P,Q)$ & $\Delta$ & $\chi_{\mathrm{orb}}$ & $|e|$ & Regime\\
+\hline
+$(1,0)$ & $1$ & $5/6$ & $1/6$ & Spherical base\\
+$(5,1)$ & $1$ & $5/6$ & $5/6$ & Spherical base\\
+$(5,2)$ & $7$ & $-1/42$ & $5/42$ & Hyperbolic base\\
+$(0,1)$ & $6$ & $0$ & $0$ & Euclidean base\\
+$(6,1)$ & $0$ & --- & --- & Fiber-parallel; separate case\\
+\hline
+\end{tabularx}
+\end{center}
+These are exact evaluations, not an exhaustive classification of fillings.
+
+\section{A parametric model of the trefoil}
+A toroidal parametrization of $T(2,3)$ is
+\[
+\begin{aligned}
+x(t)&=(R+r\cos(3t))\cos(2t),\\
+y(t)&=(R+r\cos(3t))\sin(2t),\\
+z(t)&=r\sin(3t),
+\end{aligned}
+\qquad 0\leq t\leq2\pi,
+\]
+where $R>r>0$. The choice $R=2$, $r=1$ gives a regular curve on a
+torus of revolution. This is a geometric model of the knot, not a
+simulation of Dehn filling, a computation of the filled manifold, or
+a proof of isotopy or surgery classification. The companion script
+	exttt{simulacoes/trevo_toroidal_3d.py} renders the curve, its
+supporting torus, and a planar projection.
+
+\section{Scope of the conclusions}
+The distance $\Delta$ measures intersection with the regular fiber.
+The value of $\chi_{\mathrm{orb}}$ classifies the base orbifold as
+spherical, Euclidean, or hyperbolic. The rational Euler number is
+additional Seifert data; no claim about the total geometry follows
+from the sign of $\chi_{\mathrm{orb}}$ alone. The fiber slope
+$6\mu+\lambda$ is tied to the chosen orientation and the right-handed
+trefoil convention. The computational visualization does not certify
+topological claims.
+
+\section{Epistemic status}
+The fiber slope and the conversion to the project convention are
+grounded in the cited literature and the documented convention audit.
+The formulas for $\chi_{\mathrm{orb}}$ and $|e|$ are exact algebraic
+identities in the stated domain. The examples are arithmetic checks.
+The chapter makes no claim of originality, priority, or completeness.

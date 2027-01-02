@@ -38,8 +38,11 @@ def interval_mul(a,b):
     z=(a[0]*b[0],a[0]*b[1],a[1]*b[0],a[1]*b[1]);return (min(z),max(z))
 def interval_eval(p,iv):
     out=(Q(0),Q(0))
-    for c in reversed(p.all_coeffs()):
-        out=interval_add(interval_mul(out,iv),(Q(int(c.p),int(c.q)),Q(int(c.p),int(c.q))))
+    # Horner evaluation must consume coefficients from highest to lowest degree.
+    # Reversing all_coeffs() evaluates the reversed polynomial and can flip signs.
+    for c in p.all_coeffs():
+        coeff=Q(int(c.p),int(c.q))
+        out=interval_add(interval_mul(out,iv),(coeff,coeff))
     return out
 def root_intervals(p,eps):
     out=[]

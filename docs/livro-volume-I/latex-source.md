@@ -41,7 +41,7 @@ O arquivo BibTeX inicial contém apenas três referências cujos metadados já f
 
 A execução CI 53224265661, no commit 4ecf2efb7e6c6c2cc87daf3fc9a60a701c5b0972, compilou o PDF de prova com 16 páginas. O log confirmou fontes incorporadas, arquivos .bbl e .ind gerados e upload do artefato 18434599214. O PDF não está marcado como Tagged PDF; logo, não é ainda PDF/UA.
 
-Duas execuções posteriores falharam porque a ação foi executada a partir da raiz do repositório sem working_directory adequado, procurando main.tex no lugar errado. O workflow foi restaurado para working_directory=latex/volume-I e root_file=main.tex. A versão atual também compila o teste PT/EN de ambientes matemáticos. A nova execução precisa terminar com sucesso antes de considerar a configuração corrente validada.
+A primeira falha de diretório ocorreu porque a ação recebeu o documento mestre como caminho relativo à raiz, mas sem `working_directory` nem `work_in_root_file_dir`; `\\input{preamble}` foi então procurado na raiz. A ação v3 suporta ambos os mecanismos. A configuração corrente usa `root_file: latex/volume-I/main.tex` e `work_in_root_file_dir: true`. A CI 53226147676 validou esta estratégia e o PDF de prova; execuções posteriores testam os ajustes de estilo do preâmbulo e o caminho do smoke test.
 
 ## O que existe e o que falta
 
@@ -54,3 +54,16 @@ Duas execuções posteriores falharam porque a ação foi executada a partir da 
 - Nenhuma submissão foi enviada.
 
 **Regra:** CI aprovada demonstra compilabilidade técnica do estado testado, não revisão matemática nem liberação editorial do capítulo.
+
+
+## Atualização editorial e inspeção do PDF — 02/01/2027
+
+A CI **53226147676** (commit `1a7326554c09a846368e98b7b54ac0e63dd6b947`) terminou com sucesso. O artefato `volume-I-latex-proof` (ID `18436600873`) foi baixado e inspecionado. O PDF tem 16 páginas, formato 6.5 × 9.5 in (468 × 684 pt), sumário, cabeçalhos, capítulo 4, equações numeradas, tabela bilíngue, bibliografia e índice remissivo. Todas as fontes aparecem incorporadas (`emb=yes`); as verificações de `.bbl` e `.ind` passaram. A inspeção visual não encontrou cortes ou sobreposições evidentes nas páginas examinadas.
+
+O PDF informa `Tagged: no`: ainda não há marcação semântica PDF/UA. O alt text é registrado no manifesto e no log de build, não incorporado como estrutura acessível do PDF. A tradução do capítulo 4 segue em revisão e a amostra não está liberada para submissão.
+
+A validação posterior encontrou dois defeitos de infraestrutura, já corrigidos no código: (i) o parser de `pdffonts` foi alterado para usar `$(NF-4)`, porque nomes de tipo de fonte ocupam largura variável; (ii) ambientes portugueses foram mantidos apenas no preâmbulo, com estilos plain/definition/remark adequados, removendo redeclaração duplicada do pacote `.sty`. O smoke test agora usa `root_file: latex/volume-I/tests/math-environments-smoke.tex` com `work_in_root_file_dir: true`.
+
+A CI 53226193311 falhou na compilação por duplicação de ambiente, corrigida; a CI 53226212173 falhou pelo mesmo defeito, corrigido. As execuções 53226441201 e 53226457543 testam o estado atualizado; o resultado final e o artefato precisam ser confirmados antes de congelar a infraestrutura editorial. A prova da CI 53226147676 é um primeiro PDF validado, não a prova final do estado atual.
+
+Registro completo: [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).

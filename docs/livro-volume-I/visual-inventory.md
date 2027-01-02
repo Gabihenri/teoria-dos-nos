@@ -428,3 +428,26 @@ O PDF do build 331 (run `53300706745`, artefato `18467345710`, 219 páginas) foi
 - O cabeçalho da terceira coluna agora cabe sem hifenização no próprio cabeçalho; as três colunas permanecem dentro das margens, linhas horizontais completas, sem colisão ou sobreposição.
 - As quebras de palavras em células longas do corpo da tabela são tipográficas e legíveis; não comprometem a leitura.
 - A classificação CORRIGIR do build 330 fica encerrada para este item. A aprovação é visual, não uma homologação matemática.
+
+
+## 19. Auditoria visual dedicada — capítulos 6–16 (PDF build 331)
+
+PDF `main.pdf`, artefato `18467345710`, 219 páginas. Foram examinadas as páginas físicas 47–88 em folhas de contato e abertas a 150 dpi as páginas com tabelas/caixas. A classificação é visual/editorial, não uma validação matemática.
+
+| Elemento | Página física | Classificação | Observação |
+|---|---:|---|---|
+| Cap. 6 — tabela comparativa de invariantes | 49 | **APROVADO** | Três colunas, quebras naturais, margens preservadas e sem colisões. |
+| Cap. 7 — caixa da característica orbifold e número de Euler | 52 | **APROVADO** | Caixas centralizadas, contornos completos e separação suficiente do texto. |
+| Cap. 7 — tabela de regimes orbifold | 52 | **APROVADO** | Cabeçalho e sete linhas alinhados; sem corte. |
+| Cap. 7 — tabela de exemplos exatos | 53 | **APROVADO** | Cinco linhas legíveis; colunas e regras horizontais consistentes. |
+| Cap. 8 — tabela de exemplos de torus knots | 57 | **APROVADO** | Seis colunas legíveis, sem invasão de margens. |
+| Cap. 8 — tabela de fluxo de construção | 58 | **APROVADO** | Numeração 1–6 e texto dentro da largura; sem colisão. |
+| Cap. 9 — tabela de auditoria combinatória | 61 | **APROVADO** | Três colunas e oito linhas legíveis, regras completas. |
+| Cap. 10 — tabela de contagens celulares | 63 | **APROVADO** | Duas colunas, rótulos e valores alinhados; sem corte. |
+| Cap. 11 — tabela de contagens exatas | 67 | **APROVADO** | Duas colunas e cinco linhas legíveis. |
+| Cap. 11 — equação do gênero e prosa subsequente | 68 | **CORRIGIR** | O fechamento do ambiente matemático estava depois da frase em prosa, causando composição colada/ilegível (“boxedg=1.There…”). Fonte corrigida em `15f1764d`: display matemático encerrado antes da frase. A nova composição aguarda build posterior e reconferência. |
+| Cap. 12 — tabela de dados de Seifert | 70 | **APROVADO** | Três colunas e seis linhas legíveis; equações adjacentes bem separadas. |
+| Caps. 13–15 — equações e caixas de resultados | 74–84 | **APROVADO** | Displays centrados e legíveis; não há tabelas/diagramas dedicados nesses trechos. |
+| Cap. 16 — tabela de distância entre inclinações | 87 | **APROVADO** | Duas colunas, regra vertical contínua e cinco linhas alinhadas. |
+
+**Correção aplicada:** o bloco do capítulo 11 foi reestruturado para encerrar `\[...\]` após a equação e deixar “The resulting genus is one.” em prosa normal. Não houve alteração matemática. A aprovação visual definitiva desse item depende do PDF recompilado.

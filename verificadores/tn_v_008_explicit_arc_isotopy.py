@@ -3,8 +3,6 @@
 from pathlib import Path
 import importlib.util
 import sympy as sp
-import xml.etree.ElementTree as ET
-from fractions import Fraction as Q
 
 ROOT=Path(__file__).resolve().parents[1]
 BRIDGE=ROOT/"verificadores"/"tn_v_008_normal_form_endpoint_bridge.py"
@@ -152,10 +150,8 @@ def verify_convex_reference(poly):
     assert all(v==signs[0] and v!=0 for v in signs),signs
 
 def main():
-    transport=bridge.transport
-    root=ET.parse(transport.SVG).getroot()
-    model_q=tuple((Q(x),Q(y)) for x,y in transport.MODEL)
-    src=tuple((sp.Rational(x),sp.Rational(y)) for x,y in transport.MODEL)
+    states=comb.inv.states_on_common_disk()
+    src=tuple((sp.Rational(x),sp.Rational(y)) for x,y in bridge.transport.MODEL)
     tgt=bridge.target_boundary(src)
     total_triangles=0
     for panel in ("before","after"):

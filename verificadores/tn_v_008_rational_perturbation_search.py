@@ -319,6 +319,19 @@ def main():
     print("The fixed vertical levels preserve over/under order whenever projected")
     print("crossings persist; a separate endpoint crossing census remains required.")
     print("A failed bounded search is not an impossibility or minimality proof.")
+    legacy_configs=[("zero",0),("alternating",1),("alternating",2),
+        ("linear",1),("quadratic",1),("quadratic",2),
+        ("independent",1),("independent",2),("independent",4),
+        ("sparse",1),("sparse",2),("sparse",4)]
+    legacy_passed=0
+    for mode,scale in legacy_configs:
+        report=audit_candidate(build_movie(states,candidate_vectors(counts,scale,mode)))
+        print(f"LEGACY mode={mode} scale={scale} pass={report['pass']} "
+              f"events={len(report['all_events'])} benign={report['benign_alignments']} "
+              f"failures={len(report['failures'])} first_failure={report['first_failure']}")
+        legacy_passed+=int(report["pass"])
+    print("LEGACY_CANDIDATES_TESTED:",len(legacy_configs))
+    print("LEGACY_CANDIDATES_PASSED:",legacy_passed)
     print("DIRECTED CONTROLS: tangential D-shift along AB, preserving F_D roots.")
     for scale in (1,10,100,1000):
         controls=directed_shift_D_along_AB(states,scale)

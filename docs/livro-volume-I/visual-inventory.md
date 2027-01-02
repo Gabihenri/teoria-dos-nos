@@ -192,3 +192,9 @@ A aprovação não certifica as normalizações matemáticas por si só, não su
 A inspeção do SVG-fonte `diagramas/reidemeister-I.svg` confirma que o caminho imerso passa duas vezes pelo ponto (915,270). Os vetores tangentes proporcionais nos dois ramos são (8,-5) e (1,1); o determinante é 13, diferente de zero, logo o cruzamento projetado é transversal. A lacuna `ri-underpass-gap` interrompe o segundo ramo; `ri-overpass-bridge` restaura continuamente o primeiro ramo. O caminho completo tem uma única auto-interseção indicada, com seta de orientação na extremidade direita.
 
 Esta verificação é geométrica sobre os comandos Bézier declarados, não uma prova de isotopia relativa à fronteira nem uma inspeção do PDF/site renderizado. A variante espelhada TN-V-009 deve ser auditada separadamente. Estado TN-V-006: **GEOMETRIA DO CRUZAMENTO CONFIRMADA; AGUARDAR INSPEÇÃO RENDERIZADA E REVISÃO DE ISOTOPIA**.
+
+## 17. TN-V-009 — auditoria geométrica da variante espelhada de RI
+
+A transformação `translate(0 520) scale(1 -1)` reflete o diagrama verticalmente. O ponto de cruzamento (915,270) do original é levado a (915,250) no painel espelhado. Os vetores tangentes (8,-5) e (1,1) tornam-se (8,5) e (1,-1), cujo determinante é −13, não nulo. Assim, o cruzamento continua transversal e a reflexão inverte a orientação do plano, trocando o sinal do cruzamento sob a convenção usual, com a orientação transportada pela reflexão. A lacuna permanece no ramo subpassante e o ramo sobrepassante é redesenhado continuamente.
+
+A checagem confirma a reflexão geométrica dos caminhos, mas não substitui inspeção do PDF/site nem prova de isotopia relativa à fronteira. Estado: **GEOMETRIA DA REFLEXÃO CONFIRMADA; AGUARDAR INSPEÇÃO RENDERIZADA E REVISÃO INDEPENDENTE**.

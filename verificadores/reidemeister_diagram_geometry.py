@@ -134,8 +134,8 @@ assert immersed_d.count("M") == 1, "RI must be one connected path"
 assert immersed_d.count("915 270") == 2, "RI must encode one repeated double point"
 assert "M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" in overpass_d
 assert "915 270" in overpass_d, "overpass bridge must continue through the crossing"
-assert gap_d == "M898 257 L932 283", "underpass gap must be centered and extended along the underpassing branch"
-assert float(gap.attrib["style"].split(":")[-1]) >= 20.0, "underpass gap must remain visibly wider than the curve stroke"
+assert gap_d == "M908 263 L922 277", "underpass gap must be short and centered on the crossing"
+assert float(gap.attrib["style"].split(":")[-1]) == 19.0, "underpass gap must be modestly wider than the 7-unit curve stroke"
 assert immersed.attrib.get("marker-end") == "url(#end)", "orientation arrow belongs to complete arc endpoint"
 # Local tangent vectors of the two visits to the repeated point.
 ri_over_tangent = (120.0, -75.0)
@@ -176,7 +176,7 @@ for i in range(len(ri_polyline)-1):
 assert ri_self_intersections == {(915.0, 270.0)}, (
     f"RI must have exactly one self-crossing at (915,270), found {ri_self_intersections}"
 )
-print("RI: one connected immersed path; exactly one geometric self-crossing; continuous overpass; extended, visible underpass-only gap; true endpoint arrow.")
+print("RI: one connected immersed path; exactly one geometric self-crossing; continuous overpass; short, centered underpass-only gap; true endpoint arrow.")
 # Mirroring reverses the planar orientation, hence the crossing sign, while
 # preserving one connected arc and the over/under relation.
 mirror_root = ET.fromstring(ri_mirror_svg)

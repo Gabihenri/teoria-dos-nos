@@ -19,7 +19,7 @@
 <text x="285" y="392" text-anchor="middle" class="small">zero crossings / zero cruzamentos</text>
 <g transform="translate(0 520) scale(1 -1)">
   <path id="ri-mirror-immersed-arc" class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330" marker-end="url(#end)"/>
-  <path id="ri-mirror-underpass-gap" class="gap" d="M898 257 L932 283" style="stroke-width:25"/>
+  <path id="ri-mirror-underpass-gap" class="gap" d="M908 263 L922 277" style="stroke-width:19"/>
   <path id="ri-mirror-overpass-bridge" class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150"/>
 </g>
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>

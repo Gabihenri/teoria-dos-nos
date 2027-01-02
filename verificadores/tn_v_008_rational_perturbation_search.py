@@ -44,10 +44,49 @@ def load_states():
 
 
 def poly_point(p0,p1,q):
-    return tuple(sp.Poly(sp.Rational(p0[k].numerator,p0[k].denominator)
-        +T*(sp.Rational(p1[k].numerator,p1[k].denominator)-sp.Rational(p0[k].numerator,p0[k].denominator))
-        +T*(1-T)*sp.Rational(q[k].numerator,q[k].denominator),T).as_expr()
-        for k in range(2))
+    # q is either a rational vector (legacy degree 0) or two coefficient
+    # tuples (x(t), y(t)); multiplication by t(1-t) fixes both endpoints.
+    if len(q)==2 and isinstance(q[0], tuple):
+        qx=sum(sp.Rational(c.numerator,c.denominator)*T**k for k,c in enumerate(q[0]))
+        qy=sum(sp.Rational(c.numerator,c.denominator)*T**k for k,c in enumerate(q[1]))
+    else:
+        qx=sp.Rational(q[0].numerator,q[0].denominator)
+        qy=sp.Rational(q[1].numerator,q[1].denominator)
+    out=[]
+    for k,qk in enumerate((qx,qy)):
+        a=sp.Rational(p0[k].numerator,p0[k].denominator)
+        b=sp.Rational(p1[k].numerator,p1[k].denominator)
+        out.append(sp.expand(a+T*(b-a)+T*(1-T)*qk))
+    return tuple(out)
+
+
+def polynomial_candidate_vectors(counts,degree,scale,mode):
+    """Rational Q_i(t) coefficients, independent by strand and vertex."""
+    out=[]
+    for strand,n in enumerate(counts):
+        row=[]
+        for i in range(n):
+            if i in (0,n-1):
+                row.append(((Q(0),)*(degree+1),(Q(0),)*(degree+1)))
+                continue
+            xs=[]; ys=[]
+            for k in range(degree+1):
+                if mode=="independent":
+                    nx=((i+2)*(strand+3)*(k+5)*7+i*i+3*k)%19-9
+                    ny=((i+3)*(strand+5)*(k+7)*11+2*i*i+k)%23-11
+                    dx=41+2*strand+3*k; dy=47+2*strand+2*k
+                elif mode=="sparse":
+                    active_x=((i+strand+k)%max(2,n-2)==0)
+                    active_y=((2*i+strand+2*k)%max(2,n-2)==1)
+                    nx=(strand+1)*(k+1) if active_x else 0
+                    ny=-(strand+2)*(k+1) if active_y else 0
+                    dx=29+strand+2*k; dy=31+strand+3*k
+                else:
+                    raise ValueError(mode)
+                xs.append(Q(scale*nx,dx)); ys.append(Q(scale*ny,dy))
+            row.append((tuple(xs),tuple(ys)))
+        out.append(tuple(row))
+    return tuple(out)
 
 
 def orient(a,b,c):
@@ -243,23 +282,22 @@ def main():
     states=load_states()
     counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
     print("Common subdivision vertices per strand:",counts)
-    print("Candidate family: affine interpolation + t(1-t)Q_i, Q_i rational constants")
-    configs=[("zero",0),("alternating",1),("alternating",2),
-             ("linear",1),("quadratic",1),("quadratic",2),
-             ("independent",1),("independent",2),("independent",4),
-             ("sparse",1),("sparse",2),("sparse",4)]
+    print("Candidate family: affine interpolation + t(1-t)Q_i(t), rational Q_i")
+    configs=[(degree,mode,scale) for degree in (1,2,3)
+             for mode in ("independent","sparse") for scale in (1,3)]
     passed=[]
-    for mode,scale in configs:
-        controls=candidate_vectors(counts,scale,mode)
+    for degree,mode,scale in configs:
+        controls=polynomial_candidate_vectors(counts,degree,scale,mode)
         movie=build_movie(states,controls)
         report=audit_candidate(movie)
-        print(f"CANDIDATE mode={mode} scale={scale} pass={report['pass']} "
+        print(f"CANDIDATE degree={degree} mode={mode} scale={scale} pass={report['pass']} "
               f"polynomials={report['orientation_polynomials']} "
               f"root_free={report['root_free']} first_failure={report['first_failure']}")
-        if report["pass"]: passed.append((mode,scale,report))
+        if report["pass"]: passed.append((degree,mode,scale,report))
     print("CANDIDATES_TESTED:",len(configs))
     print("CANDIDATES_PASSED:",len(passed))
-    print("Scope: exact Sturm root counts for orientation determinants on (0,1).")
+    print("Scope: exact Sturm root counts for orientation determinants on (0,1),")
+    print("with exact incidence classification at the first inter-strand failure.")
     print("A pass would certify no inter-strand segment contacts, no nonadjacent")
     print("self-intersections, and no collinear consecutive triples in this family.")
     print("The fixed vertical levels preserve over/under order whenever projected")

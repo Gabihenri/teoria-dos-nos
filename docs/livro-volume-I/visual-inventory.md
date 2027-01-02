@@ -338,3 +338,17 @@ PDF integrado de 219 páginas. Foram renderizadas e inspecionadas as páginas f�
 | TN-V-008 — Reidemeister III | 36 | APROVADO visualmente (mantida do build 320) | Três cruzamentos par-a-par distintos, sem ponto triplo no diagrama final; a auditoria anterior permanece válida, pois o desenho não foi alterado neste build. |
 
 A inspeção confirma que a simples presença de uma pequena lacuna não basta para validar os diagramas de tipo I: é necessário representar um único arco imerso e sua auto-interseção com a informação de sobre/baixo. O build 324 não libera TN-V-006 nem TN-V-009. Próxima correção deve redesenhar o percurso completo, não apenas deslocar os extremos do curl.
+
+
+## 13. Auditoria visual dedicada — build 326 (artefato 18463575853)
+
+PDF de 219 páginas, commit `ba1d5805`. Inspeção direta das páginas físicas 33 e 35, renderizadas a 120 dpi.
+
+| Código | Página física | Classificação | Justificativa |
+|---|---:|---|---|
+| TN-V-006 — Reidemeister I | 33 | CORRIGIR | A figura mostra a curva azul cruzando/roçando a linha horizontal em mais de uma posição; a lacuna do subpassante não fica inequívoca na rasterização. O desenho não comunica com clareza um único auto-cruzamento transversal de um único arco. |
+| TN-V-009 — Reidemeister I espelhado | 33 | CORRIGIR | A imagem espelhada repete a ambiguidade estrutural: não se distingue com segurança um único cruzamento com sobre/baixo bem codificado. |
+| TN-V-007 — Reidemeister II | 35 | APROVADO visualmente | Dois cruzamentos projetados distintos são legíveis; a linha azul horizontal é contínua e o ramo verde-azulado é interrompido nos dois cruzamentos. A seta está presente. A aprovação é composicional, não prova independente da isotopia. |
+| TN-V-008 — Reidemeister III | 36 | APROVADO visualmente (mantida) | Não foi alterada no build 326; mantém a aprovação visual anterior do build 320. |
+
+O PDF confirma legendas PT/EN e alt text no fonte para as quatro figuras. O TN-V-006 e o TN-V-009 permanecem bloqueantes. A correção seguinte deve desenhar o cruzamento único com a continuidade de um só arco explicitada e a lacuna branca efetivamente visível no ramo subpassante; não basta apenas indicar a lacuna em texto.

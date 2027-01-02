@@ -211,3 +211,10 @@ A pesquisa AH.885 teve sua auditoria de orientação e simplicidade concluída e
 ### Revalidação mais recente — CI 53226831835 (02/01/2027)
 
 A execução 53226831835 terminou com sucesso e publicou o artefato [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226831835/artifacts/18436452878). O pacote contém PDF principal de 16 páginas e smoke test PT/EN de 2 páginas, logs e manifesto de alt text. A CI verificou fontes incorporadas, bibliografia BibTeX, índice MakeIndex e compilação dos ambientes matemáticos nos dois idiomas. O PDF continua sem marcação semântica (Tagged: no); PDF/UA é pendência explícita. A amostra do capítulo 4 é tradução de trabalho, não aprovada para submissão.
+
+
+### Nova prioridade visual — 02/01/2027
+
+O Capítulo 4 recebeu a primeira aplicação do padrão visual científico: diagramas TikZ com curvas suaves, halo branco no ramo inferior, seta de orientação, cores sóbrias, mapa conceitual, caixas discretas para conceitos e resultados, e tabela com melhor espaçamento. A auditoria visual dedicada está em diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Inventário bilíngue e alt text: latex/volume-I/figures/alt-text.md.
+
+Os oito itens incluídos no documento mestre estão classificados provisoriamente como CORRIGIR até a nova compilação e inspeção visual item a item. Nenhum item será aprovado apenas por passar na CI. A página pública também precisa ser conferida diretamente após o deploy. PDF/UA continua pendente.

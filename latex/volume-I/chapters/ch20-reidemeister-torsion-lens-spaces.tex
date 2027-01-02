@@ -1,0 +1,23 @@
+% Chapter 20 — Reidemeister torsion of lens spaces.
+\chapter{Reidemeister Torsion of Lens Spaces}
+\label{ch:lens-space-reidemeister-torsion}
+\section{Conventions and cellular chain complex}
+Let $L(p,q)=S^3/\langle t\rangle$, where $t(z_1,z_2)=(\zeta z_1,\zeta^q z_2)$, $\zeta=e^{2\pi i/p}$, and $\gcd(p,q)=1$. Let $r$ satisfy $qr\equiv1\pmod p$. For the standard one-cell-in-each-dimension CW structure, use the lifted chain complex
+\[0\longrightarrow\mathbb Z[C_p]\xrightarrow{1-t^r}\mathbb Z[C_p]\xrightarrow{N}\mathbb Z[C_p]\xrightarrow{1-t}\mathbb Z[C_p]\longrightarrow0,\]
+where $N=1+t+\cdots+t^{p-1}$. The identities $(1-t)N=N(1-t^r)=0$ verify that consecutive boundary maps compose to zero. The precise torsion representative depends on the chosen lifts, orientations, and chain-versus-cochain convention.
+\section{Nontrivial local coefficients}
+For a unit $n$ modulo $p$, define $\rho_n(t)=\zeta^n$. Tensoring with this one-dimensional representation gives
+\[0\longrightarrow\mathbb C\xrightarrow{1-\zeta^{rn}}\mathbb C\xrightarrow{0}\mathbb C\xrightarrow{1-\zeta^n}\mathbb C\longrightarrow0.\]
+Since $n$ and $rn$ are nonzero modulo $p$, both displayed nonzero maps are isomorphisms. The complex is acyclic. The trivial representation is excluded.
+\section{Torsion formula and ambiguity}
+With the cellular convention fixed above, the standard formula is represented by
+\[\tau_n(L(p,q))=(1-\zeta^n)(1-\zeta^{rn}),\qquad qr\equiv1\pmod p.\]
+Changes of lifts and orientations introduce the usual indeterminacy by sign and powers of $\zeta$; changing the generator permutes the characters. Some references use the inverse torsion convention. Comparisons must use one consistent convention and the full character family.
+\section{The examples $L(7,1)$ and $L(7,2)$}
+For $p=7$, the inverse of $q=1$ is $r=1$, while the inverse of $q=2$ is $r=4$. Thus the selected representatives are
+\[\tau_n(L(7,1))=(1-\zeta^n)^2,\qquad \tau_n(L(7,2))=(1-\zeta^n)(1-\zeta^{4n}).\]
+The exact cyclotomic computation in the repository compares the families over all units $n$ modulo $7$, normalizing each value by the indeterminacy $\pm\zeta^k$. The resulting spectra differ for $q=1$ and $q=2$, and agree for $q=2$ and $q=4$, as expected from the modular classification in Chapter~\ref{ch:lens-space-classification}.
+\section{Exact computational certificate}
+The program \texttt{simulacoes/torcao\_reidemeister\_lens.py} represents $\mathbb Z[\zeta]$ as $\mathbb Z[x]/(\Phi_p(x))$, performs exact polynomial reduction, computes all nontrivial character values, and normalizes by $\pm x^k$. Its self-test checks the cases $L(7,1)$, $L(7,2)$, and $L(7,4)$. This is a finite algebraic check; it is not a proof of the general classification theorem.
+\section{Epistemic status}
+The chain complex and acyclicity calculation are explicit under the stated convention. The torsion formula is a classical result whose normalization must be matched to the chosen cellular bases. The code verifies finite cyclotomic identities and comparisons, not arbitrary homeomorphisms or the general necessity-and-sufficiency theorem.

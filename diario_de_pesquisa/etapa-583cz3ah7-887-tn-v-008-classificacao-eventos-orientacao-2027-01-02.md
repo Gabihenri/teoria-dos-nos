@@ -20,3 +20,10 @@ A etapa não classifica, sozinha, o tipo topológico local de todos os eventos, 
 
 Verificador: `verificadores/tn_v_008_orientation_event_classification.py`.  
 Workflow: `.github/workflows/tn-v-008-orientation-event-classification.yml`.
+
+
+## Resultado CI — 02/01/2027
+
+CI `53229926820`: **success**. Foram reconciliados 108 instantes algébricos distintos e 214 incidências de polinômios de orientação. As 214 incidências mudam de sinal entre os intervalos racionais adjacentes; não houve zeros sem mudança de sinal nem raízes nos extremos do parâmetro. Distribuição: A–B = 8, A–C = 122 e B–C = 84 incidências com mudança de sinal. Em dois instantes (índices 71 e 95) apareceu uma única incidência, enquanto nos demais houve duas.
+
+**Interpretação limitada:** o resultado descreve a mudança de sinal dos determinantes de orientação associados aos pares de segmentos. Não demonstra que cada incidência corresponda a um cruzamento geométrico distinto, nem classifica isoladamente nascimento/desaparecimento de cruzamentos ou a coerência over/under. A constância do censo geométrico nas células abertas vem da AH.886; a separação vertical uniforme vem da AH.881. A auditoria completa AH.854 continua não homologada.

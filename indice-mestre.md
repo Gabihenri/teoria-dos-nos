@@ -879,3 +879,8 @@ A AH.884 constrói, para cada painel, `f_s(x)=(1-s)g(x)+s f(x)`, onde `g` é a i
 ## AH.7.886 — censo de cruzamentos únicos nas células abertas (02/01/2027)
 
 - **Homologada no escopo restrito:** CI `53229600506` (success). As 108 raízes algébricas globais particionam o parâmetro em 109 células abertas não vazias. Em um representante racional exato de cada célula, o censo por pontos geométricos únicos foi AB=1, AC=1 e BC=1, constante em todas as células. Isso elimina a discrepância de contagem genérica no interior das células e complementa AH.855/AH.856. Não classifica, sozinho, os tipos locais de todos os eventos nos instantes algébricos, não certifica over/under e não substitui a extensão ambiente. AH.854 permanece não homologada como auditoria completa. Verificador: `verificadores/tn_v_008_unique_crossing_open_cell_census.py`.
+
+
+## AH.7.887 — classificação algébrica dos eventos de orientação (02/01/2027)
+
+- **Homologada no escopo algébrico restrito:** CI `53229926820` (success). Em 108 instantes algébricos, foram classificadas 214 incidências de polinômios de orientação; todas mudam de sinal, sem contatos de sinal preservado nem raízes nos extremos. Distribuição: AB=8, AC=122, BC=84. Isso não equivale à classificação topológica dos cruzamentos nem à auditoria over/under; AH.854 permanece não homologada. Verificador: `verificadores/tn_v_008_orientation_event_classification.py`.

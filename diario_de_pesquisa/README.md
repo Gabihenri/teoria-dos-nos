@@ -1546,3 +1546,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
  
 - [AH.7.885 — isotopia PL explícita dos seis arcos (02/01/2027)](etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md) — CI 53226088409 aprovada; seis isotopias PL individuais relativas aos extremos, 69 triângulos e extensão ambiente composta com AH.858/AH.882; sem homeomorfismo planar único.
 - [AH.7.886 — censo exato de cruzamentos únicos nas células abertas (02/01/2027)](etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-celulas-abertas-2027-01-02.md) — CI 53229600506 aprovada; 108 eventos algébricos, 109 células abertas e contagem AB=AC=BC=1 em todas; AH.854 não é automaticamente homologada.
+
+- [AH.7.887 — classificação algébrica dos eventos de orientação (02/01/2027)](etapa-583cz3ah7-887-tn-v-008-classificacao-eventos-orientacao-2027-01-02.md) — CI 53229926820 aprovada; 108 instantes, 214 incidências e 214 mudanças de sinal; não certifica por si só tipos topológicos nem over/under.

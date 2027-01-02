@@ -61,3 +61,16 @@ CI may validate file presence and formatting, but it cannot certify these mathem
 A auditoria dedicada está registrada em [Inventário visual do Volume I, seção 6](visual-inventory.md#6-auditoria-visual-preliminar--capitulo-5). TN-V-010 (unknot/RI) e TN-V-011 (Hopf) estão classificados como **CORRIGIR**: ambos os SVGs redesenham um traço preto sobre a lacuna branca, cobrindo a indicação de subpassagem; o Hopf também não tem setas de orientação. A tabela comparativa TN-T-005 está classificada como **CORRIGIR / AGUARDAR PROVA**, pois ainda não foi convertida para LaTeX nem inspecionada no PDF.
 
 Nenhum desses elementos deve ser incorporado à amostra LaTeX até que a correção seja renderizada e inspecionada no PDF e no site, com classificação e reconferência registradas. A revisão matemática das convenções de Alexander e Jones permanece separada e pendente.
+
+
+## 6. Reinspeção de tabelas, legendas bilíngues e alt text — build 304 (02/01/2027)
+
+As duas tabelas da amostra LaTeX foram atualizadas em `ch05-table-unknot-hopf-unlink.tex`: legendas PT/EN com `\\bicaption` e descrições com `\\alttext`. O manifesto `figures/alt-text.md` agora contém os IDs `ch05-tab-01-structure` e `ch05-tab-02-polynomials`.
+
+Build 304 (run `53266069306`, artefato `18452063287`) concluiu com sucesso. Inspeção visual dedicada das páginas físicas 39–44 confirmou:
+- duas legendas com as linhas Português/English;
+- tabela estrutural completa, com três linhas e três colunas legíveis;
+- tabela polinomial completa, com Alexander e Jones em colunas separadas;
+- nenhuma colisão, corte ou sobreposição observados.
+
+**Estado das tabelas: APROVADAS VISUALMENTE nesta prova.** Não é aprovação matemática das normalizações nem da afirmação `Δ_H(x,y) doteq 1`. A revisão independente das convenções de Alexander/Jones, da orientação/sinal do Hopf e da bibliografia Rolfsen/Adams continua pendente. Os SVGs TN-V-010/TN-V-011 não foram incorporados ao PDF e permanecem em gate separado; não confundir a aprovação das tabelas com a aprovação das figuras.

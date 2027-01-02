@@ -84,6 +84,30 @@ jobs:
           test -s latex/volume-I/ch05-table-smoke.pdf
           test -s latex/volume-I/ch05-table-context-smoke.pdf
           test -s latex/volume-I/reidemeister-I-visual-smoke.pdf
+      - name: Inspect master and English sample tagged PDFs
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y qpdf poppler-utils
+          mkdir -p "$RUNNER_TEMP/pdfua-check"
+          for source in latex/volume-I/main.pdf latex/volume-I/sample-en.pdf; do
+            test -s "$source"
+            dest="$RUNNER_TEMP/pdfua-check/$(basename "$source")"
+            cp "$source" "$dest"
+            info="$dest.info"
+            qdf="$dest.qdf"
+            pdfinfo "$dest" > "$info"
+            qpdf --qdf --object-streams=disable "$dest" "$qdf"
+            tagged=no; struct=no; alt=no
+            grep -E '^Tagged:[[:space:]]+yes$' "$info" >/dev/null && tagged=yes || true
+            grep -a -q '/StructTreeRoot' "$qdf" && struct=yes || true
+            grep -a -q '/Alt' "$qdf" && alt=yes || true
+            echo "RESULT $(basename "$source") tagged=$tagged StructTreeRoot=$struct Alt=$alt"
+            test "$tagged" = yes
+            test "$struct" = yes
+            test "$alt" = yes
+          done
       - name: Check master log for unresolved references and citations
         shell: bash
         run: |
@@ -191,7 +215,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/pdfua-check"
-          for source in latex/volume-I/tests/pdfua-minimal-smoke.pdf latex/volume-I/main.pdf latex/volume-I/sample-en.pdf; do
+          for source in latex/volume-I/tests/pdfua-minimal-smoke.pdf; do
             echo "STRUCTURE AUDIT: $source"
             if [ ! -s "$source" ]; then
               echo "RESULT tagged=no StructTreeRoot=no Alt=no (PDF missing)"

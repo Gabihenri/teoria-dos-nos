@@ -341,7 +341,7 @@ A classificação combinada do ledger AH.854, AH.886 e AH.888 indica que os 11 e
 
 Foi implementado um gerador de candidatos da forma (P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i), com (Q_i) racional e nulo nos seis extremos marcados. A primeira busca testa seis padrões controlados (nulo, alternado, linear e quadrático, com escalas racionais 1 e 2). O verificador usa polinômios de orientação exatos e contagem de raízes no intervalo inteiro ((0,1)), não amostragem temporal, examinando pares inter-fios, segmentos não adjacentes do mesmo fio e triplas consecutivas.
 
-A execução AH.7.894 run 1 está em andamento; ainda não há resultados por candidato. A família atual é restrita a (Q_i) constante em (t), portanto uma busca negativa não implicará inexistência de filmes com perturbações polinomiais gerais. Um eventual candidato aprovado ainda precisará da auditoria endpoint-inclusive, da ordem over/under e da certificação espacial completa. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
+As runs 2–7 concluíram como execuções de busca/diagnóstico; a run 7 (`53271567784`) antecede o classificador exato e não certifica candidatos. A família atual é restrita a (Q_i) constante em (t), portanto uma busca negativa não implicará inexistência de filmes com perturbações polinomiais gerais. Um eventual candidato aprovado ainda precisará da auditoria endpoint-inclusive, da ordem over/under e da certificação espacial completa. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
 
 [Diário AH.7.894 — parâmetros, método e resultados por candidato](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
 
@@ -354,3 +354,10 @@ As duas execuções da busca limitada terminaram: seis candidatos racionais (nul
 ### AH.7.894 — intervalos isoladores da primeira falha
 
 A run 6 obteve intervalos racionais isoladores (multiplicidade 1) para o determinante de orientação do par AB, segmentos 1/0, em cada um dos seis candidatos. Os intervalos são registrados no diário AH.7.894. A raiz de um único determinante indica alinhamento de um extremo com a reta suporte do outro segmento; não basta para provar interseção segmentar. A classificação exige verificar os outros três determinantes na mesma raiz e os parâmetros de incidência. Portanto, o motivo geométrico da falha permanece em aberto, e zero candidatos aprovados continua sendo apenas resultado do teste conservador limitado.
+
+
+## AH.7.894 — estado atualizado em 02/01/2027
+
+A run 7 (`53271567784`) foi confirmada como concluída com sucesso, mas executou a versão anterior ao classificador exato de incidência. Os seis candidatos permanecem sem certificação; os intervalos racionais isoladores da primeira falha estão no [diário AH.7.894](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
+
+O classificador algébrico foi integrado ao verificador e está sob nova CI (`53271957198` e execuções de commits subsequentes). Ele procura avaliar os outros três determinantes e os parâmetros de incidência na mesma raiz isolada. Ainda não se deve inferir contato geométrico apenas do primeiro determinante nulo. Nenhum candidato está aprovado. AH.854 não homologada; inexistência/minimalidade não demonstradas; `Wh(C15)` em aberto.

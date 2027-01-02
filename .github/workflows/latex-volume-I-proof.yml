@@ -105,7 +105,7 @@ jobs:
             info="$dest.info"
             qdf="$dest.qdf"
             pdfinfo "$dest" > "$info"
-            qpdf --qdf --object-streams=disable "$dest" "$qdf"
+            qpdf --warning-exit-0 --qdf --object-streams=disable "$dest" "$qdf"
             tagged=no; struct=no; alt=no
             grep -E '^Tagged:[[:space:]]+yes$' "$info" >/dev/null && tagged=yes || true
             grep -a -q '/StructTreeRoot' "$qdf" && struct=yes || true

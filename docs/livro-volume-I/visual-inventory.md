@@ -511,11 +511,11 @@ Não foram encontrados defeitos tipográficos que exigissem CORRIGIR ou SUBSTITU
 | 11–16 | build 333, pp. 66–88 | **APROVADO**, incluindo correção do cap. 11 p. 68 | Marcação semântica e revisão editorial final. |
 | 17–29 | build 333, pp. 89–143 | **APROVADO** | Revisão matemática e bibliográfica independente. |
 | 30 | build 330, pp. 149–150 | **APROVADO** | Reinspeção no PDF mais recente se houver alteração de paginação/conteúdo. |
-| 31–32 | build 333, bloco pp. 151–158 | **PENDENTE de auditoria visual dedicada** | Inspecionar tabelas, caixas, equações e eventuais esquemas em resolução de página. |
+| 31–32 | build 333, pp. 151–158 | **APROVADO** | Auditoria dedicada concluída na seção 24; sem defeitos visuais. PDF/UA permanece pendente. |
 | 33–34 | build 330, pp. 161–165 | **APROVADO** | Reinspeção após alterações futuras. |
 | 35–43 | build 330, pp. 169–212 | **APROVADO**, com cap. 41 corrigido e reinspecionado no build 331 p. 201 | Reinspeção após mudanças; PDF/UA. |
 
-**Próximo bloco visual ainda não auditado:** capítulos 31–32. “Auditado” significa inspeção visual documentada, não aprovação matemática, bibliográfica ou de acessibilidade.
+**Cobertura visual:** 43/43 capítulos possuem blocos auditados. Não há faixa de capítulos sem auditoria inicial documentada. “Auditado” significa inspeção visual documentada, não aprovação matemática, bibliográfica ou de acessibilidade.
 
 ## 23. Revisão editorial das amostras em inglês — capítulos 4 e 5
 

@@ -354,3 +354,12 @@ A varredura dos fontes dos capítulos 1–40 encontrou uma macro dentro de matem
 - Build 281 (`53264130391`), commit `e9e41bfd`, e build 282 (`53264187541`), commit `228a6841`, estavam em execução na última consulta. O 282 é o build que inclui a documentação final no README; ambos incorporam a curadoria 35–40 e a correção no capítulo 11.
 - Pages 5194 (`53264187565`), commit `228a6841`, estava em execução na última consulta. Pages 5193 foi cancelado por concorrência. Nenhum status de publicação final foi confirmado.
 - A tentativa de acesso direto a `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` falhou com “URL is not accessible via this tool”. Não declarar site verificado.
+
+### Auditoria complementar do build 281 e correção pós-build
+
+- Build 281: run 53264130391, sucesso, commit e9e41bfd, PDF de 217 páginas, Tagged: no. O commit inclui as 35 macros dos capítulos 35–40 e a correção de genus no capítulo 11.
+- O índice do build 281 contém as entradas 23–40. A extração e inspeção visual das páginas físicas 215–217 confirmam a hierarquia e os números de página; páginas 215–216 em duas colunas e página 217 com cinco linhas finais, esparsa, mas legível e sem cortes/sobreposição.
+- Os quatro overfulls permaneceram idênticos aos do build 273: 0,31857 pt (cap. 21); 0,10214 pt (cap. 30); 3,70724 pt (cap. 33); 1,30823 pt (cap. 41). BibTeX sem warnings e sem referências/citações indefinidas no log.
+- Ressalva de qualidade: ao inspecionar o texto do PDF 281, detectei quatro sequências malformadas de barra invertida dupla seguida de "index" impressas no corpo do capítulo 35. Eram duplicações não necessárias às entradas do índice (as seis entradas conceituais já estavam nos títulos de seção). Removi essas sequências do fonte no commit 57ff8615. Portanto, build 281 é evidência de que as macros de índice dos capítulos 35–40 foram processadas, mas não é a prova final de qualidade tipográfica do capítulo 35.
+- Build 283 (53264351101), commit 57ff8615, estava em execução na última consulta e é o primeiro build posterior à correção do capítulo 35. Aguardando PDF para validação final.
+- Pages 5194 (53264187565) concluiu com sucesso no commit 228a6841; Pages 5196 estava em execução no commit 6c4d8037 e Pages 5197 pendente no commit 57ff8615. A publicação mais recente com o fonte corrigido ainda não foi confirmada.

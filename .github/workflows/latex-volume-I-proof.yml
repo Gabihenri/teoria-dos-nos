@@ -54,5 +54,6 @@ jobs:
             latex/volume-I/math-environments-smoke.pdf
             latex/volume-I/math-environments-smoke.log
             latex/volume-I/figures/alt-text.md
+            diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
           if-no-files-found: error
           retention-days: 30

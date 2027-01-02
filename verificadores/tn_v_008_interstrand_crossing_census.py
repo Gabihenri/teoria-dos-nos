@@ -51,13 +51,17 @@ def root_contacts(entries,source,interval):
         signs=tuple(prev.sign_at_root(p,source,interval) for p in polys)
         tests=((signs[2],A,C,D),(signs[3],B,C,D),
                (signs[0],C,A,B),(signs[1],D,A,B))
-        for orient,P,U,V in tests:
-            if orient==0 and audit.on_closed_segment_at_root(P,U,V,source,interval):
-                found[pair].append((P,i,j))
+        for label,(orient,P,U,V) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
+            if orient==0:
+                inside=audit.on_closed_segment_at_root(P,U,V,source,interval)
+                print("ROOT_CONTACT_TEST",pair,i,j,label,"inside=",inside,
+                      "orientation=",orient,"isolator=",interval)
+                if inside:
+                    found[pair].append((P,i,j,label))
     unique={}
     for pair,records in found.items():
         classes=[]
-        for P,i,j in records:
+        for P,i,j,*_ in records:
             for cls in classes:
                 Q=cls[0][0]
                 if all(prev.sign_at_root(sp.Poly(P[k]-Q[k],T),source,interval)==0

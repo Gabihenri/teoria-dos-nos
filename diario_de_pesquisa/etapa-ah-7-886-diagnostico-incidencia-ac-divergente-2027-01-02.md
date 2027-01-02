@@ -1,0 +1,3 @@
+# AH.7.886 — diagnóstico da incidência AC divergente
+
+A execução 53242799974, após adoção do predicado coordenado, retornou 4 pontos de contato únicos: AB=0, AC=2, BC=2, em vez do total esperado de 5 (AC=3, BC=2). A asserção foi mantida. Foi acrescentada instrumentação ROOT_CONTACT_TEST por par de fios, par de segmentos e rótulo do vértice (A_on_CD, B_on_CD, C_on_AB, D_on_AB), registrando se a incidência coordenada foi aceita. O objetivo é localizar exatamente a terceira incidência AC que o predicado anterior aceitava e determinar se era falso positivo do produto escalar ou se há falha de orientação/representação. Nenhuma contagem esperada foi alterada.

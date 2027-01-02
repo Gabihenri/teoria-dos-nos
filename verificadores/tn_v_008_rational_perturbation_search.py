@@ -105,6 +105,26 @@ def directed_shift_D_along_AB(states,scale):
     return tuple(tuple(row) for row in controls)
 
 
+
+def directed_normal_D_to_AB(states,scale):
+    """Move marked vertex D normally to AB, targeted at the recurring B/C contact.
+
+    For the active AB support line, F_D(t)=orient(A_1(t),A_2(t),D(t)).
+    Adding Q_D=scale*J(B_A(t)-A_A(t)) changes F_D by
+    scale*t*(1-t)*||B_A(t)-A_A(t)||^2, strictly positive on (0,1)
+    whenever the AB edge is nondegenerate. This is the exact targeted
+    evasion condition; the full movie still requires the global audit.
+    """
+    counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
+    controls=[[(Q(0),Q(0)) for _ in range(n)] for n in counts]
+    a0=states["before"]["A"][1]; a1=states["after"]["A"][1]
+    b0=states["before"]["A"][2]; b1=states["after"]["A"][2]
+    vx0=b0[0]-a0[0]; vy0=b0[1]-a0[1]
+    vx1=(b1[0]-a1[0])-vx0; vy1=(b1[1]-a1[1])-vy0
+    controls[1][1]=((-scale*vy0,-scale*vy1),(scale*vx0,scale*vx1))
+    return tuple(tuple(row) for row in controls)
+
+
 def orient(a,b,c):
     return sp.expand((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))
 
@@ -372,16 +392,16 @@ def main():
         legacy_passed+=int(report["pass"])
     print("LEGACY_CANDIDATES_TESTED:",len(legacy_configs))
     print("LEGACY_CANDIDATES_PASSED:",legacy_passed)
-    print("DIRECTED CONTROLS: tangential D-shift along AB, preserving F_D roots.")
-    for scale in (1,10,100,1000):
-        controls=directed_shift_D_along_AB(states,scale)
-        movie=build_movie(states,controls)
-        report=audit_candidate(movie)
-        print(f"DIRECTED scale={scale} pass={report['pass']} "
-              f"polynomials={report['orientation_polynomials']} "
-              f"root_free={report['root_free']} benign={report['benign_alignments']} "
-              f"events={len(report['all_events'])} failures={len(report['failures'])} "
-              f"first_failure={report['first_failure']}")
+    print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
+    controls=directed_normal_D_to_AB(states,1)
+    movie=build_movie(states,controls)
+    report=audit_candidate(movie)
+    print(f"DIRECTED normal-D scale=1 pass={report['pass']} "
+          f"polynomials={report['orientation_polynomials']} "
+          f"root_free={report['root_free']} benign={report['benign_alignments']} "
+          f"events={len(report['all_events'])} failures={len(report['failures'])} "
+          f"failures_by_type={report['failure_counts']} "
+          f"first_failure={report['first_failure']}")
 
 
 if __name__=="__main__":

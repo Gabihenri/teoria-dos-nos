@@ -160,11 +160,11 @@ def main():
     total_triangles=0
     for panel in ("before","after"):
         targets=bridge.target_paths(panel)
-        poly=tuple((Q(x),Q(y)) for x,y in transport.POLYGONS[panel])
+        collar_poly=tuple((Q(x),Q(y)) for x,y in transport.POLYGONS[panel])
         center=tuple(Q(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
             raw=transport.parse_path(root,f"riii-{panel}-{name}")
-            source=tuple(simp(p) for p in transport_svg_path(raw,poly,center,model_q))
+            source=tuple(simp(p) for p in transport_svg_path(raw,collar_poly,center,model_q))
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
             n=max(len(source)-1,len(target)-1)
             S=resample(source,n);T=resample(target,n)
@@ -182,11 +182,11 @@ def main():
             assert not collinear,(panel,name,"collinear overlap",collinear)
             assert hits=={S[0],S[-1]},(panel,name,"interior source-target intersection",hits)
             # Boundary of the lens: source P->Q, then target Q->P.
-            poly=list(S)+list(reversed(T[1:-1]))
+            lens_poly=list(S)+list(reversed(T[1:-1]))
             records={"q_index":n}
-            active=simplify_boundary(poly,records)
+            active=simplify_boundary(lens_poly,records)
             assert 0 in active and n in active
-            triangles,winding=ear_triangulation(poly,active)
+            triangles,winding=ear_triangulation(lens_poly,active)
             # Recover source and target boundary vertices after collinear reduction.
             source_simp=sorted([i for i in active if i<=n])
             target_simp=sorted([0,n]+[i for i in active if i>n],
@@ -201,7 +201,7 @@ def main():
             # Every abstract triangle is nondegenerate in both realizations.
             phys_signs=[];ref_signs=[];ratios=[]
             for tri in triangles:
-                ap,bp,cp=(poly[i] for i in tri)
+                ap,bp,cp=(lens_poly[i] for i in tri)
                 ar,br,cr=(refcoords[i] for i in tri)
                 dp=orient(ap,bp,cp);dr=orient(ar,br,cr)
                 assert dp!=0 and dr!=0,(panel,name,tri,dp,dr)

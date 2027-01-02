@@ -451,3 +451,26 @@ PDF `main.pdf`, artefato `18467345710`, 219 páginas. Foram examinadas as págin
 | Cap. 16 — tabela de distância entre inclinações | 87 | **APROVADO** | Duas colunas, regra vertical contínua e cinco linhas alinhadas. |
 
 **Correção aplicada:** o bloco do capítulo 11 foi reestruturado para encerrar `\[...\]` após a equação e deixar “The resulting genus is one.” em prosa normal. Não houve alteração matemática. A aprovação visual definitiva desse item depende do PDF recompilado.
+
+
+## 20. Auditoria visual dedicada — capítulos 17–29 (PDF build 333)
+
+PDF `main.pdf`, artefato `18468365116`, 219 páginas. Inspeção por folhas de contato de todas as páginas físicas 89–143; conferência ampliada das tabelas e displays nas páginas 91, 114 e 127, além dos trechos de abertura/fecho de cada capítulo. O exame procurou prosa capturada por ambientes matemáticos, concatenação, cortes de margem, colisões, sobreposição e quebras de tabela.
+
+| Capítulo / elemento | Páginas físicas | Classificação | Resultado da inspeção |
+|---|---:|---|---|
+| 17 — tabela de exemplos exatos e fórmulas de geometria Seifert | 89–92 (tabela p. 91) | **APROVADO** | Tabela com seis linhas, cinco colunas visuais e regras verticais/horizontais legíveis; nenhuma célula invade margem. |
+| 18 — fórmulas de inclinações e tabela/caixa de exemplos | 93–96 | **APROVADO** | Displays e texto permanecem separados; sem corte ou sobreposição. |
+| 19 — classificação de lens spaces e fórmulas | 97–100 | **APROVADO** | Equações e listas numeradas legíveis; não foi detectada prosa dentro de display. |
+| 20 — complexo celular e torsão | 101–104 | **APROVADO** | Matrizes e expressões centralizadas, com espaçamento regular; sem colisões. |
+| 21 — critérios de homotopia simples e torsão de Whitehead | 105–108 | **APROVADO** | Equações alinhadas e texto explicativo em parágrafos próprios; sem clipping. |
+| 22 — grupo de Whitehead, Bass units e fórmulas de posto | 109–112 | **APROVADO** | Fórmulas e listas legíveis; margens preservadas. |
+| 23 — tabela de diagnósticos numéricos e mapa logarítmico | 113–116 (tabela p. 114) | **APROVADO** | Tabela de três linhas e cinco colunas legível, alinhada e sem colisões; nota de ressalva abaixo está separada. |
+| 24 — subcampo real, unidades e regulador | 117–120 | **APROVADO** | Displays, expressões e parágrafos separados; sem sobreposição. |
+| 25 — independência multiplicativa e certificado | 121–124 | **APROVADO** | Equações e blocos de cálculo legíveis; sem corte ou prosa concatenada. |
+| 26 — índice das unidades ciclotômicas | 125–128 (p. 127 ampliada) | **APROVADO** | Fórmulas de transferência de Galois e expressões do regulador alinhadas; prosa não invade displays. |
+| 27 — determinantes de caracteres de Bass | 129–134 | **APROVADO** | Sequências de fórmulas e conclusões com espaçamento adequado; sem colisões. |
+| 28 — quadrado de Milnor ciclotômico | 135–138 | **APROVADO** | Diagramas algébricos e sequência de Mayer–Vietoris legíveis; sem clipping. |
+| 29 — índice das Bass units em Wh(C7) | 139–143 | **APROVADO** | Fórmulas, blocos de coordenadas e ressalvas finais legíveis; sem sobreposição ou corte. |
+
+**Conclusão visual:** nenhum defeito equivalente ao do capítulo 11 foi encontrado nos capítulos 17–29 do build 333. Não foi necessário classificar nenhum elemento como CORRIGIR ou SUBSTITUIR. As classificações são visuais e não constituem validação dos argumentos matemáticos.

@@ -1,3 +1,5 @@
+- **Prioridade editorial — LaTeX Volume I (01/01/2027):** estrutura inicial criada em latex/volume-I/, com documento mestre, preâmbulo matemático, pacote .sty, BibTeX restrito a três referências auditadas, capítulo 4 convertido e registro de alt text PT/EN. PDF de prova aguarda/depende da confirmação da CI; amostra não está liberada para submissão. Ver docs/livro-volume-I/latex-source.md e diário editorial 020.
+- **AH.885:** CI original 53220663506 passou, mas não homologada. Auditoria identificou risco na reamostragem por índice de segmento; refinamento comum exato foi implementado e nova CI 53221237481 deve ser confirmada antes de qualquer homologação.
 - **AH.7.839 — TN-V-008:** verificador de incidência em segmentos finitos implementado; CI `53192749270` ainda pendente na última consulta.
 - **AH.7.840 — TN-V-008:** grafo global de incidências finitas implementado; CI pendente.
 - **AH.7.838 — TN-V-008:** CI `53192503364` aprovada; 214 registros agrupados em 108 instantes algébricos, 106 grupos com dois registros, máximo de dois por grupo. Agrupamento algébrico não implica incidência geométrica.

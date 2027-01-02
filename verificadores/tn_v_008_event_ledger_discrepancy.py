@@ -24,12 +24,11 @@ def main():
     grouped = run("verificadores/tn_v_008_global_event_point_grouping.py")
     reconciled = run("verificadores/tn_v_008_global_finite_event_reconciliation.py")
 
-    grouped_times = number(r"Distinct global event times:\\s*(\\d+)", grouped, "event times")
-    grouped_points = number(r"Unique geometric event points across all pair/time records:\\s*(\\d+)", grouped, "unique points")
-    grouped_inc = number(r"Endpoint incidence records:\\s*(\\d+)", grouped, "endpoint incidences")
-    finite_none = number(r"Finite-segment audit:\\s*(\\d+)/(\\d+) source records have no finite-segment intersection", reconciled, "finite no-intersection count")
+    grouped_times = number(r"Distinct global event times:\s*(\d+)", grouped, "event times")
+    grouped_points = number(r"Unique geometric event points across all pair/time records:\s*(\d+)", grouped, "unique points")
+    grouped_inc = number(r"Endpoint incidence records:\s*(\d+)", grouped, "endpoint incidences")
     # The regex above has two captures; parse both explicitly for a consistency check.
-    m = re.search(r"Finite-segment audit:\\s*(\\d+)/(\\d+) source records have no finite-segment intersection", reconciled)
+    m = re.search(r"Finite-segment audit:\s*(\d+)/(\d+) source records have no finite-segment intersection", reconciled)
     if not m:
         raise AssertionError("finite-segment reconciliation summary missing")
     nohit, total = map(int, m.groups())

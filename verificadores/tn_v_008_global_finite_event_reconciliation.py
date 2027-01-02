@@ -33,7 +33,7 @@ def main():
     require(global_log, "Clusters involving one wire-pair type: 108", "global-ledger")
     require(
         finite_log,
-        "Classification counts: {'proper-intersection': 0, 'endpoint-contact': 0, 'no-finite-segment-intersection': 214}",
+        "Classification counts: {'proper-intersection': 0, 'endpoint-contact': 8, 'no-finite-segment-intersection': 206}",
         "finite-segment",
     )
     require(finite_log, "Distinct segment-pair keys: 130", "finite-segment")
@@ -41,9 +41,9 @@ def main():
     print("AH.7.847 global-to-finite event reconciliation: PASS")
     print("Global determinant ledger: 214 records in 108 algebraic-time clusters.")
     print("Cross-wire-pair global clusters: 0; single-pair clusters: 108.")
-    print("Finite-segment audit: 214/214 source records have no finite-segment intersection.")
+    print("Finite-segment audit: 0 proper crossings, 8 endpoint-contact records, 206 noncontacts.")
     print("Distinct finite segment-pair keys: 130.")
-    print("Interpretation: the two ledgers agree on the tested candidate roots.")
+    print("Interpretation: the corrected sign evaluator finds eight endpoint-contact records.")
     print("This is not an independent proof of event-list exhaustivity, does not")
     print("establish absence of intersections at non-inventoried times, and does")
     print("not prove relative-boundary planar isotopy or ambient spatial isotopy.")

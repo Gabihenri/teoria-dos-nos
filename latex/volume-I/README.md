@@ -87,3 +87,6 @@ CI 53226147676 produced the first inspected proof PDF (16 pages; 6.5 × 9.5 in).
 The English and Portuguese theorem environments are declared in preamble.tex, not in this helper package. The Portuguese edition uses its own chapter-level theorem sequence and preserves the plain/definition/remark semantic styles. edutnbook.sty is limited to editorial macros (bicaption, alttext, and notation shortcuts) to avoid duplicate environment declarations.
 
 The smoke test source is tests/math-environments-smoke.tex. The workflow invokes it using root_file: latex/volume-I/tests/math-environments-smoke.tex and work_in_root_file_dir: true, so its output path is deterministic. Later runs verify the corrected configuration and must be inspected before freezing the build.
+
+
+The successful run 53226441201 confirms that the smoke-test source compiles when invoked with working_directory=latex/volume-I and root_file=tests/math-environments-smoke.tex. The action writes the output PDF in the working directory as math-environments-smoke.pdf (not inside tests/). The workflow artifact path and nonempty-file gate now use latex/volume-I/math-environments-smoke.pdf. CI 53226753380 is the run queued to verify this final artifact-path correction.

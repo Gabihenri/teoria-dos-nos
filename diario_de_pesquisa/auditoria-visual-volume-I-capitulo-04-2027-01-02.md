@@ -49,14 +49,14 @@ A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. N
 
 | ID | Matemática | Cruzamentos | Vetor | Contraste | PT/EN + alt | Numeração/ref. | Consistência | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| ch04-fig-02-crossing | Conferir | Conferir | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-fig-01-chapter-map | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-tab-01-moves | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-box-01-regular-diagram | Conferir | N/A | Conferir | Conferir | Sim | N/A | Conferir | CORRIGIR |
-| ch04-box-02-type-I | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-box-03-type-II | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-box-04-type-III | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-box-05-sequence | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
+| ch04-fig-02-crossing | Coerente com a convenção declarada | Halo legível e ramo superior contínuo | Vetor confirmado no PDF | Contraste bom | PT/EN e alt text presentes | Figura 4.2; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
+| Sequência conceitual coerente | N/A | Vetor confirmado no PDF | Bom; rótulos legíveis | PT/EN e alt text presentes | Figura 4.1; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
+| Dados e variações coerentes com o texto | N/A | Texto/vetor confirmado | Boa leitura; colunas equilibradas | PT/EN e alt text presentes | Tabela 4.1; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
+| Definição compatível com o parágrafo | N/A | Vetor/texto confirmado | Bom contraste e quebra | Título PT/EN e alt text presentes | Sem numeração, conforme caixa conceitual | Consistente | CORRIGIR — aguarda recompilação final |
+| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Enunciado bilingue? Não; título e corpo inglês. Alt text PT/EN no inventário | Lema 4.1 | Moldura consistente, mas fragmento ficou separado entre páginas | CORRIGIR — inserir quebra preventiva antes do lema |
+| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Lema 4.3 | Consistente | CORRIGIR — aguarda recompilação final |
+| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Lema 4.5 | Consistente | CORRIGIR — aguarda recompilação final |
+| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Proposição 4.7 | Consistente | CORRIGIR — aguarda recompilação final |
 
 ## 5. Correções implementadas nesta revisão
 
@@ -79,3 +79,10 @@ A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. N
 
 **Estado geral: CORRIGIR / EM INSPEÇÃO.** O redesenho está implementado em fonte, mas nenhum dos oito objetos é liberado para publicação até que a compilação, inspeção do PDF e conferência da página pública estejam concluídas. Se um item falhar na correção matemática ou não puder ser legível no formato impresso, deverá ser substituído, não aprovado por conveniência.
 
+
+
+## 8. Resultado da primeira inspeção do artefato CI 53227502955
+
+A execução terminou com sucesso e produziu `volume-I-latex-proof` (16 páginas). O PDF foi aberto em visão geral e em páginas individuais dos oito itens. `pdfinfo` confirmou 16 páginas, tamanho 6.5 × 9.5 in e `Tagged: no`; `pdffonts` confirmou incorporação de todas as fontes listadas. A inspeção visual confirmou o mapa (Figura 4.1), o cruzamento (Figura 4.2), a tabela 4.1, a caixa conceitual, os lemas II e III e a proposição com boa legibilidade. O lema I ficou dividido entre duas páginas, deixando a continuação do enunciado isolada no topo da página seguinte. Isso foi classificado como defeito de composição.
+
+Correção aplicada no preâmbulo: `needspace` e `etoolbox`, com `\\BeforeBeginEnvironment` para reservar espaço antes de lemas e proposições. Também foram adicionadas referências cruzadas explícitas para as duas figuras e para a tabela. Essas correções ocorreram após o artefato 53227502955; portanto, o PDF inspecionado ainda não contém essas últimas mudanças. O estado geral permanece **CORRIGIR** até nova compilação da fonte atual e inspeção da paginação corrigida. A CI bem-sucedida anterior não homologa esta revisão posterior.

@@ -889,3 +889,8 @@ A AH.884 constrói, para cada painel, `f_s(x)=(1-s)g(x)+s f(x)`, onde `g` é a i
 ## AH.7.888 — ordem over/under nas células abertas (02/01/2027)
 
 - **Homologada no escopo genérico:** CI `53230244035` (success). Em 109 células abertas, 327 observações (um cruzamento por par em cada célula) confirmaram a ordem vertical constante A sobre B, A sobre C e B sobre C, usando níveis z_A=2, z_B=1, z_C=0. Não classifica separadamente os instantes algébricos; AH.854 permanece não homologada como auditoria completa. Verificador: `verificadores/tn_v_008_generic_cell_over_under.py`.
+
+
+## AH.7.889 — reconciliação diagnóstica dos livros de eventos (02/01/2027)
+
+- Diagnóstico em CI: comparar AH.856 (108 tempos, 10 incidências, 5 pontos) com AH.847 (214/214 raízes sem interseção finita). A divergência é preservada, não resolvida; não autoriza classificar nascimentos/desaparecimentos nem homologar AH.854. Verificador: `verificadores/tn_v_008_event_ledger_discrepancy.py`.

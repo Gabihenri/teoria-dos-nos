@@ -24,32 +24,29 @@
 6. ISBN e DOI conforme os formatos, idiomas e mecanismos de registro aplicáveis.
 7. Acesso aberto se houver opção contratual, autorização dos direitos e financiamento viável.
 
-## Estado de preparação
+## Estado de preparação — revisão em 02/01/2027
 
-| Frente | Estado auditado |
-|---|---|
-| Corpus de capítulos | 43 documentos numerados existentes, de 01 a 43, em docs/pesquisa |
-| Capítulos 33–34 | Integrados ao percurso editorial; inspeção e revisão final devem ser avaliadas no PDF completo. |
-| Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
-| Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
-| Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
-| Capítulo 38 | Presente no PDF de 213 páginas; inspeção visual amostral concluída. |
-| Capítulo 39 | Presente no PDF de 213 páginas; proveniência corrigida depois da inspeção, novo PDF pendente. |
-| Capítulo 40 | Presente no PDF de 213 páginas; tabela `tabularx` reinspecionada no build 232, sem corte ou sobreposição observados. |\n| Capítulo 41 | Presente no PDF de 213 páginas; proveniência simplificada depois da inspeção, novo PDF pendente. |\n| Capítulo 42 | Tabela corrigida e visualmente reinspecionada no PDF de 213 páginas. |\n| Capítulo 43 | Confirmado no PDF de 213 páginas; tabela epistemológica reinspecionada no build 232, sem corte ou sobreposição observados. |
+| Frente | Estado atual | Classificação |
+|---|---|---|
+| Fontes LaTeX | 43 capítulos-fonte; capítulos 1–43 | Existe |
+| PDF integrado | Build 311, 217 páginas | Existe |
+| Índice remissivo | 250 macros de origem nos capítulos 1–43; índice consolidado em build 311 | Existe |
+| Referências/citações | Build 311: zero referências/citações indefinidas; build 289: 19 entradas BibTeX, zero avisos BibTeX | Verificado nos builds registrados |
+| Rolfsen1976 / Adams2004 | Não emitidas no build 289 por ausência de cite/nocite; pertinência editorial deve ser decidida | Depende de decisão |
+| Overfull | Um residual de 0,10214 pt no capítulo 30 (build 311); capítulos 33–34 sem overfull | Existe, residual |
+| Hyperref | Zero avisos no build 311 | Verificado |
+| Fontes | Cinco avisos de substituição/formato no build 311 | Pendente de revisão |
+| PDF/UA e estrutura semântica | PDF indica `Tagged: no` | Falta |
+| Proposta e checklist editorial | Artefatos de proposta/checklist existem; devem ser adaptados às instruções reais da editora escolhida | Existe; revisão final pendente |
+| Metadados / CITATION.cff | Arquivo existe no repositório; consistência final com a edição ainda requer conferência | Existe; conferência pendente |
+| Direitos e licenças | Licenças de código/texto não substituem cessões, permissões de figuras e verificação de direitos de terceiros | Depende de revisão/autorização |
+| Figuras e legendas | Há auditorias específicas de amostras; auditoria integral de todas as figuras e texto alternativo ainda não está demonstrada | Parcial |
+| Revisão matemática externa | Não há parecer externo concluído registrado | Falta |
+| ISBN / DOI | Dependem do formato, editora e mecanismo de registro | Depende de decisão |
+| Contrato, capa e pacote final | Não concluídos | Falta |
+| Decisão de submissão | NÃO SUBMETER | Estado atual |
 
-| Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
-| Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. Build 232 (`53261870248`) concluiu: PDF 213 páginas, BibTeX sem warnings, sem referências/citações indefinidas. Os overfulls severos dos caps. 30–34 foram eliminados; restam 0,10214 pt (30), 3,70724 pt (33) e 1,30823 pt (41). Reinspeção visual 38–43 concluída, incluindo tabela do cap. 40 e tabela epistemológica do cap. 43. PDF/UA pendente. |
-| Bibliografia BibTeX | 21 chaves inventariadas; build 232 processou 19 itens, zero warnings BibTeX e sem citações/referências indefinidas. `Rolfsen1976` e `Adams2004` não foram emitidas; decidir se devem ser citadas ou removidas. |
-| Índice remissivo | 121 macros `\\index` nos capítulos 1–22 (12 preexistentes + 36 nos caps. 5–10 + 36 nos caps. 11–16 + 37 nos caps. 17–22). Build 250 ainda em execução; validação das entradas 11–16 no `.ind` e no PDF pendente. Curadoria 23–43 pendente. |
-| Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
-| Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
-
-| Metadados de livro | Incompletos; CITATION.cff atual descreve o repositório como software |
-| Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
-| Submissão | Não enviada a nenhuma editora |
-
-**Auditoria dos capítulos 1–6:** concluída como diagnóstico editorial; conversões LaTeX dos capítulos 1–3 agora existem como arquivos de trabalho, sem aprovação final. Os capítulos 4 e 5 têm traduções de trabalho em inglês, ainda não liberadas como amostras. Consulte [a auditoria dos capítulos 1–6](audit-capitulos-01-06.md), as [auditorias das traduções dos capítulos 4 e 5](ch04-translation-audit.md) e o [índice dos manuscritos ingleses](../../manuscrito/en/README.md).
+Este quadro não presume exigências específicas da Springer Nature ou da AMS. Os requisitos formais deverão ser conferidos nas instruções vigentes da editora escolhida. Não se deve interpretar licença MIT/CC BY como autorização automática para publicar conteúdo de terceiros ou como substituto de contrato editorial.
 
 ## Documentos desta área
 

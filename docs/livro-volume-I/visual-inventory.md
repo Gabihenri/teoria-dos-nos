@@ -382,3 +382,18 @@ As legendas PT/EN estão completas e legíveis. A auditoria aprova a composiçã
 ## 16. Build 330 — métricas tipográficas e bibliográficas
 
 O log `main.log` do artefato 18464306907 registra PDF de 219 páginas, um único overfull residual de `0.10214 pt` no capítulo 30 (linhas 179–182), sem overfulls nos capítulos 33–34. Permanecem cinco avisos de fonte: indisponibilidade de `U/rsfs/m/n` nos tamanhos 5.5, 10.5, 18.2 e 13.7, mais aviso de substituição de tamanho. A extração do log não mostra avisos hyperref; a contagem de referências/citações deve ser confirmada no `main.log` e `main.blg` antes de generalizar. `Tagged: no` continua sendo bloqueio para PDF/UA.
+
+
+## 17. Auditoria visual dedicada — capítulos 30, 33 e 34 (build 330)
+
+Fonte: PDF `main.pdf` do artefato `18464306907`, 219 páginas. Renderização e inspeção direta a 110 dpi; a página física é indicada abaixo. A auditoria cobre esquemas, caixas, tabelas e elementos visuais presentes, inclusive a ausência de figuras dedicadas onde o capítulo é textual.
+
+| Elemento | Página física | Classificação | Observação |
+|---|---:|---|---|
+| Cap. 30 — tabela de estado (Demonstrated / Computationally verified / Conditional / Open) | 150 | **APROVADO** | Colunas e bordas alinhadas; conteúdo não invade margens; linhas e quebras legíveis. A linha de status editorial abaixo está visualmente separada. |
+| Cap. 30 — mapa de leitura e lista de escopo | 149–150 | **APROVADO** | Hierarquia de títulos, enumeração e marcadores legíveis; sem sobreposição ou corte. Não há esquema gráfico dedicado nessas páginas. |
+| Cap. 33 — bloco de síntese dos certificados TN-V-008 | 161–162 | **APROVADO** | Blocos em negrito e parágrafos recuados mantêm hierarquia consistente; não há figura/caixa gráfica dedicada no trecho. Texto denso, mas legível. |
+| Cap. 34 — tabela de ordem dos cruzamentos Before/After | 164 | **APROVADO** | Tabela compacta, alinhada e sem corte; relações de ordem distinguíveis nas três linhas. |
+| Cap. 34 — fórmulas de coordenadas e subseções de correspondência | 163–165 | **APROVADO** | Fórmulas centradas e separadas do texto; títulos e transições de seção legíveis; sem colisão visual. |
+
+Não foram encontrados elementos gráficos dedicados adicionais nos trechos auditados dos capítulos 30, 33 e 34. Portanto, não há item a classificar como SUBSTITUIR; os elementos existentes estão APROVADOS visualmente. Esta classificação é tipográfica/visual, não certifica os resultados matemáticos nem amplia o escopo dos certificados AH. AH.854 continua não homologada e a identificação geométrica original de C15 permanece em aberto.

@@ -32,7 +32,7 @@ def point_on_segment_at_root(point0,point1,seg0,seg1,source,interval):
     V=inc.moving(seg0[1],seg1[1])
     for coord in (0,1):
         product=sp.Poly(sp.expand((P0[coord]-U[coord])*(P0[coord]-V[coord])),T)
-        if prev.sign_at_root(source,interval,product)>0:
+        if prev.sign_at_root(product,source,interval)>0:
             return False
     return True
 

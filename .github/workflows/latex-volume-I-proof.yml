@@ -96,13 +96,35 @@ jobs:
             echo "Suspicious ?? token found in master log."
             exit 1
           fi
+      - name: Always print TeX failure diagnostics
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          for log in latex/volume-I/main.log latex/volume-I/sample-en.log latex/volume-I/tests/pdfua-minimal-smoke.log; do
+            echo "::group::$log"
+            if [ -f "$log" ]; then
+              grep -n -m 1 -E '^! |LaTeX Error:|Package .* Error:|Fatal error occurred' "$log" || true
+              tail -n 100 "$log"
+            else
+              echo "LOG NOT CREATED: $log"
+            fi
+            echo "::endgroup::"
+          done
       - name: Upload proof PDF and build logs
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: volume-I-latex-proof
           path: |
             latex/volume-I/main.pdf
             latex/volume-I/main.log
+            latex/volume-I/sample-en.pdf
+            latex/volume-I/sample-en.log
+            latex/volume-I/sample-en.aux
+            latex/volume-I/tests/pdfua-minimal-smoke.pdf
+            latex/volume-I/tests/pdfua-minimal-smoke.log
+            latex/volume-I/tests/pdfua-minimal-smoke.aux
             latex/volume-I/main.aux
             latex/volume-I/main.bbl
             latex/volume-I/main.blg
@@ -118,7 +140,7 @@ jobs:
             latex/volume-I/reidemeister-I-visual-smoke.log
             latex/volume-I/figures/alt-text.md
             diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 30
 
   sample-en:
@@ -143,4 +165,45 @@ jobs:
             latex/volume-I/sample-en.log
             latex/volume-I/sample-en.bbl
           if-no-files-found: error
+          retention-days: 30
+
+  pdfua-minimal:
+    name: Isolate tagpdf Figure and Aside structure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile minimal PDF/UA tagging smoke test
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: tests/pdfua-minimal-smoke.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Inspect minimal tagged PDF
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          if [ -s latex/volume-I/tests/pdfua-minimal-smoke.pdf ]; then
+            pdfinfo latex/volume-I/tests/pdfua-minimal-smoke.pdf | tee /tmp/minimal-pdfinfo.txt
+            qpdf --qdf --object-streams=disable latex/volume-I/tests/pdfua-minimal-smoke.pdf /tmp/minimal-qdf.pdf
+            grep -a -n '/StructTreeRoot\|/Alt\|/S /Figure\|/S /Aside' /tmp/minimal-qdf.pdf | head -80
+            grep -E '^Tagged:[[:space:]]+yes$' /tmp/minimal-pdfinfo.txt
+            grep -a -q '/StructTreeRoot' /tmp/minimal-qdf.pdf
+            grep -a -q '/Alt' /tmp/minimal-qdf.pdf
+          else
+            echo "Minimal PDF not generated; inspect uploaded .log."
+            exit 1
+          fi
+      - name: Always upload minimal PDF diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdfua-minimal-diagnostics
+          path: |
+            latex/volume-I/tests/pdfua-minimal-smoke.pdf
+            latex/volume-I/tests/pdfua-minimal-smoke.log
+            latex/volume-I/tests/pdfua-minimal-smoke.aux
+          if-no-files-found: warn
           retention-days: 30

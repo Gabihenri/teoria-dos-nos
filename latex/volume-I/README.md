@@ -58,7 +58,7 @@ Não foram adicionados placeholders, referências presumidas ou metadados não v
 
 ## Índice remissivo
 
-O preâmbulo carrega `makeidx`, chama `\\makeindex` e o mestre chama `\\printindex`. A auditoria inicial encontrou 12 macros `\\index` nos capítulos 1–4. Foram inseridas 36 macros nos capítulos 5–10, 36 nos capítulos 11–16 e 37 nos capítulos 17–22, com hierarquias e remissivas justificadas. O total de fonte passa a 121 macros nos capítulos 1–22. Build 243 confirmou a remissiva `trefoil, see knot`; build 250, ainda em execução na última consulta, deverá validar as macros dos capítulos 11–16. As macros dos capítulos 17–22 são posteriores ao build 250 e exigirão nova compilação. Curadoria dos capítulos 23–43 permanece pendente. Detalhes e tabela capítulo→entrada→local em `diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md`. A presença do pipeline MakeIndex não significa que o índice esteja editorialmente completo.
+O preâmbulo carrega `makeidx`, chama `\\makeindex` e o mestre chama `\\printindex`. A auditoria inicial encontrou 12 macros `\\index` nos capítulos 1–4. Foram inseridas 36 macros nos capítulos 5–10, 36 nos capítulos 11–16, 37 nos capítulos 17–22 e 35 nos capítulos 23–28. O total de fonte passa a 156 macros nos capítulos 1–28. Build 257 validou as entradas 17–22 no índice gerado, com inspeção visual dedicada; antecede a curadoria 23–28, que aguarda nova compilação. Curadoria dos capítulos 29–43 permanece pendente. Detalhes e tabela capítulo→entrada→local em `diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md`. A presença do pipeline MakeIndex não significa que o índice esteja editorialmente completo.
 
 
 ## Build 232 — prova integral e auditoria visual (2027-01-02)

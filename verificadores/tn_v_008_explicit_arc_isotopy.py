@@ -125,11 +125,8 @@ def main():
     total_triangles=0
     for panel in ("before","after"):
         targets=bridge.target_paths(panel)
-        collar_poly=tuple((Q(x),Q(y)) for x,y in transport.POLYGONS[panel])
-        center=tuple(Q(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
-            raw=transport.parse_path(root,f"riii-{panel}-{name}")
-            source=tuple(simp(p) for p in transport_svg_path(raw,collar_poly,center,model_q))
+            source=tuple(simp(p) for p in states[panel][name])
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
             n=max(len(source)-1,len(target)-1)
             S=resample(source,n);T=resample(target,n)

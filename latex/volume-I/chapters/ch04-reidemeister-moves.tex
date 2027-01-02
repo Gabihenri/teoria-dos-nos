@@ -72,22 +72,26 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=.88,line cap=round,line join=round]
-\draw[link strand,very thick] (-2,0)--(-.45,0);
-\draw[link strand,very thick] (-.45,0) .. controls (0,0) and (.1,1.1) .. (.8,1.0) .. controls (1.55,.9) and (1.5,-.55) .. (.55,-.62) .. controls (-.2,-.7) and (-.5,-.05) .. (.05,.12);
+\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
+\draw[under strand,very thick] (-1.55,0) .. controls (-.8,0) and (-.75,1.15) .. (0,1.15) .. controls (.9,1.15) and (1.15,.1) .. (.2,-.25);
+\draw[crossing halo,white,line width=5pt] (-.12,-.05)--(.28,.15);
+\draw[link strand,very thick] (-2,0)--(2,0);
+\draw[move arrow] (2.2,0)--(2.65,0);
 \end{tikzpicture}
-\bicaption{TN-V-006: movimento de Reidemeister I, com criação ou remoção de um curl.}{TN-V-006: Reidemeister move I, creating or removing a curl.}
-\alttext{A strand forms a single curl with one crossing; the overpassing branch is continuous and the underpassing branch is interrupted by a white gap.}
+\bicaption{TN-V-006: movimento de Reidemeister I, com um curl e um cruzamento auto-projetado.}{TN-V-006: Reidemeister move I, with a curl and one projected self-crossing.}
+\alttext{A single strand forms a small curl and one projected self-crossing; the crossing is marked by a white underpass gap.}
 \label{fig:tn-v-006}
 \end{figure}
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=.88,line cap=round,line join=round]
-\draw[link strand,very thick] (-2,0)--(-.45,0);
-\draw[link strand,very thick] (-.45,0) .. controls (0,0) and (.1,-1.1) .. (.8,-1.0) .. controls (1.55,-.9) and (1.5,.55) .. (.55,.62) .. controls (-.2,.7) and (-.5,.05) .. (.05,-.12);
+\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
+\draw[under strand,very thick] (-1.55,0) .. controls (-.8,0) and (-.75,-1-.15) .. (0,-1-.15) .. controls (.9,-1-.15) and (-1-.15,.1) .. (.2,.25);
+\draw[crossing halo,white,line width=5pt] (-.12,.05)--(.28,-.15);
+\draw[link strand,very thick] (-2,0)--(2,0);
+\draw[move arrow] (2.2,0)--(2.65,0);
 \end{tikzpicture}
-\bicaption{TN-V-009: variante espelhada do movimento de Reidemeister I.}{TN-V-009: mirror-image variant of Reidemeister move I.}
-\alttext{A strand forms a mirrored curl below the main arc, with one crossing and a white underpass gap.}
+\bicaption{TN-V-009: variante espelhada do movimento de Reidemeister I, com orientação refletida.}{TN-V-009: mirror-image Reidemeister I move, with reflected orientation.}
+\alttext{A mirrored curl with one projected self-crossing; the underpassing branch is marked by a white gap.}
 \label{fig:tn-v-009}
 \end{figure}
 \begin{lemma}[Local preservation under Move I]
@@ -114,13 +118,14 @@ The earlier source SVG is not used in this proof; the current TikZ illustration 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[link strand,very thick] (-2,.55) .. controls (-.6,.55) and (.6,.55) .. (2,.55);
-\draw[under strand,very thick] (-2,-.55) .. controls (-.65,-.55) and (-.4,1.2) .. (.15,.55) .. controls (.7,-.1) and (.55,-.55) .. (2,-.55);
-\draw[crossing halo,white,line width=4pt] (-.72,.55)--(-.48,.55);
-\draw[move arrow] (2.25,0)--(2.7,0);
+\draw[under strand,very thick] (-2,-.85) .. controls (-1.2,-.85) and (-1.1,.85) .. (-.55,.85) .. controls (0,.85) and (.05,-.85) .. (.65,-.85) .. controls (1.2,-.85) and (1.25,.85) .. (2,.85);
+\draw[crossing halo,white,line width=5pt] (-.95,-.03)--(-.55,.03);
+\draw[crossing halo,white,line width=5pt] (.55,-.03)--(.95,.03);
+\draw[link strand,very thick] (-2,0)--(2,0);
+\draw[move arrow] (2.2,0)--(2.65,0);
 \end{tikzpicture}
-\bicaption{TN-V-007: movimento de Reidemeister II, criando ou cancelando dois cruzamentos.}{TN-V-007: Reidemeister move II, creating or cancelling two crossings.}
-\alttext{Two branches meet in two transverse crossings; over-under data are indicated by the continuous overpassing branch and interrupted underpassing branch.}
+\bicaption{TN-V-007: movimento de Reidemeister II, com dois cruzamentos transversais de sinais opostos.}{TN-V-007: Reidemeister move II, with two transverse crossings of opposite signs.}
+\alttext{Two strands cross transversely at two distinct points. The horizontal strand passes over; the other strand is interrupted at both crossings.}
 \label{fig:tn-v-007}
 \end{figure}
 
@@ -147,12 +152,17 @@ The TN-V-008 vector illustration below is a schematic for type III. Its geometri
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[link strand,very thick] (-1.5,-1)--(1.5,1);
-\draw[under strand,very thick] (-1.5,1)--(1.5,-1);
-\draw[link strand,very thick] (0,-1.5)--(0,1.5);
+% Three pairwise crossings at distinct projected points; height order A>B>C.
+\draw[under strand,very thick] (-1.6,-.8)--(1.6,.8);
+\draw[crossing halo,white,line width=5pt] (-.15,-.08)--(.15,.08);
+\draw[crossing halo,white,line width=5pt] (.65,.32)--(.95,.48);
+\draw[under strand,very thick] (.8,-1.35)--(.8,1.35);
+\draw[crossing halo,white,line width=5pt] (.65,.08)--(.95,-.08);
+\draw[link strand,very thick] (-1.8,0)--(1.8,0);
+\node[font=\scriptsize] at (-1.35,1.05) {$A>B>C$};
 \end{tikzpicture}
-\bicaption{TN-V-008: movimento de Reidemeister III, passando um ramo pelo cruzamento dos outros dois.}{TN-V-008: Reidemeister move III, moving one branch across the crossing of the other two.}
-\alttext{Three strands form three pairwise crossings; one branch passes across the crossing of the other two while the crossing count is preserved.}
+\bicaption{TN-V-008: movimento de Reidemeister III, com três cruzamentos par-a-par em pontos distintos.}{TN-V-008: Reidemeister move III, with three pairwise crossings at distinct points.}
+\alttext{Three strands have three pairwise crossings at distinct points, with consistent height order A above B above C; no triple point occurs.}
 \label{fig:tn-v-008}
 \end{figure}
 \begin{lemma}[Local preservation under Move III]

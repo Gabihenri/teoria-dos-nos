@@ -269,3 +269,35 @@ A leitura direta dos seis arquivos LaTeX dos capítulos 23–28 resultou em **35
 - **Limite:** build 257 antecede a curadoria dos capítulos 23–28. Não valida as 35 macros inseridas nesta rodada.
 - **Pages 5160** — run `53263351826`, commit `c9504118`, sucesso; artefato `18451252664`. O artefato HTML foi gerado para a versão editorial que registrava 121 macros até os capítulos 22; é anterior às novas inserções 23–28.
 - A tentativa de acesso direto ao site público deve ser repetida após a publicação da atualização corrente. A inspeção de artefato Pages não substitui a verificação direta da URL.
+
+## Curadoria efetiva dos capítulos 29–34 (02/01/2027)
+
+A leitura direta dos fontes dos capítulos 29–34 resultou em **38 macros `\\index{...}`**. Os termos foram inseridos em passagens de definição, argumento estrutural, construção ou certificado, sem replicação de cada ocorrência posterior.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 29 | `group ring!residual reduction`; `Milnor square!compatibility condition`; `Whitehead group!identification`; `Whitehead group!trivial units`; `unit lattice!integral basis`; `Bass units!subgroup index` | `ch29-bass-index-whitehead-c7.tex`, linhas 63, 84, 103, 122, 160 e 184; redução residual, identificação com Wh(C7), quociente por unidades triviais e índice Bass. |
+| 30 | `integral gluing!algebraic and geometric distinction`; `Milnor square!boundary map`; `residual quotient!order two`; `Whitehead group!candidate residual unit`; `finite search!bounded classification`; `C15 gluing!topological identification` | `ch30-integral-c15-gluing-synthesis.tex`, linhas 14, 38, 70, 92, 147 e 183; separação entre modelo algébrico e colagem geométrica, classe de fronteira e problema topológico não resolvido. |
+| 31 | `involution!sign`; `congruence!roots of unity modulo odd order`; `arithmetic orbit!sign orbit`; `Chinese remainder theorem`; `prime power!square roots of unity`; `Whitehead torsion!arithmetic limitation` | `ch31-arithmetic-multiplier-orbits-odd-orders.tex`, linhas 12, 22, 33, 40, 46 e 86; contagem das soluções e órbitas de sinal para n ímpar. |
+| 32 | `lens space!multiplier`; `group ring!residual unit`; `integral group ring!unit certificate`; `Whitehead torsion!lens-space self-equivalence`; `arithmetic orbit!torsion comparison`; `group ring!augmentation`; `Higman theorem` | `ch32-whitehead-torsion-lens-21.tex`, linhas 12, 23, 49, 72, 80 e 84; multiplicadores, unidade residual, certificado integral e comparação de torção. |
+| 33 | `Reidemeister III!spatial normal form`; `ambient isotopy!explicit shear`; `knot diagram!projection`; `Reidemeister III!triple point`; `vector field!compact support`; `tangle!marked endpoints` | `ch33-explicit-spatial-reidemeister-iii.tex`, linhas 4, 22, 39, 48, 55 e 74; forma normal espacial, isotopia ambiente, projeção e condição de fronteira marcada. |
+| 34 | `Reidemeister III!crossing census`; `marked disk!boundary correspondence`; `piecewise-linear map!disk correspondence`; `piecewise-linear isotopy!event analysis`; `planar graph!marked obstruction`; `ambient isotopy!spatial certificate`; `crossing!projected geometric census` | `ch34-svg-geometric-correspondence-reidemeister-iii.tex`, linhas 13, 50 (duas entradas), 65, 84, 106 e 133; correspondência SVG, análise de eventos, obstruções marcadas e censo de cruzamentos. |
+
+**Contagem acumulada:** 194 macros nos capítulos 1–34: 12 preexistentes nos capítulos 1–4, 36 nos capítulos 5–10, 36 nos capítulos 11–16, 37 nos capítulos 17–22, 35 nos capítulos 23–28 e 38 nos capítulos 29–34. A contagem é de comandos no fonte; termos idênticos em capítulos diferentes são consolidados pelo MakeIndex.
+
+### Hierarquia e limites
+
+- Subentradas distinguem a condição de compatibilidade do quadrado de Milnor, as órbitas aritméticas, os tipos de certificados de unidade e as etapas do argumento de isotopia ambiente.
+- Não foram acrescentadas remissivas `see`: não se identificou variante lexical autônoma cuja remissão fosse mais útil do que a entrada hierárquica.
+- O capítulo 30 explicita que a classe de fronteira em um modelo de pullback auxiliar não é automaticamente a torção de Whitehead da colagem geométrica original C15.
+- Os capítulos 33–34 distinguem censo de cruzamentos projetados, correspondências PL específicas e isotopia ambiente; AH.854 não é homologada por AH.886.
+- A colagem C15 e `Wh(C15)` permanecem em aberto.
+
+## Build 264 — falha diagnosticada e correção aplicada
+
+- Build 264: run `53263589405`, commit `8347c690`, falhou na compilação LaTeX antes de produzir PDF ou artefato.
+- Causa identificada no log: macro `\\index{minimal polynomial}` foi colocada dentro do ambiente de matemática em `ch24-real-cyclotomic-subfield-c7.tex`, linha 26. O erro fatal foi `Display math should end with $$`.
+- Correção aplicada: a expressão matemática original foi restaurada sem macro interna; a macro foi movida para a frase em texto corrido que afirma que (f) é o polinômio minimal.
+- O build 264 não produziu PDF; por isso não há validação das entradas 23–28, nem novos resultados confiáveis de BibTeX/referências/overfulls para esse run. As mensagens de referências e citações indefinidas no log ocorreram antes do ciclo normal de resolução, porque a compilação foi interrompida.
+- A correção e a curadoria 29–34 são posteriores ao build 264. É necessária uma nova execução para validar as fontes atuais.
+- Pages 5169: run `53263589401`, sucesso no commit `8347c690`, anterior às correções e à curadoria 29–34. Não valida a página editorial atual.

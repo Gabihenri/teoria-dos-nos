@@ -45,8 +45,13 @@
 \newenvironment{demonstracao}[1][Demonstração]{\begin{proof}[#1]}{\end{proof}}
 \usepackage{graphicx}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc}
+\usetikzlibrary{arrows.meta,calc,positioning,shadows.blur,decorations.pathreplacing}
 \usepackage{booktabs,tabularx,array}
+\usepackage[most]{tcolorbox}
+\tcbset{enhanced,breakable,boxrule=0.45pt,arc=1.2mm,left=1.4mm,right=1.4mm,top=1mm,bottom=1mm,before skip=7pt,after skip=7pt}
+\newtcolorbox{keyresultbox}{colback=blue!3!white,colframe=blue!45!black,fonttitle=\bfseries,title={Key result / Resultado-chave},attach boxed title to top left={yshift=-1.5mm,xshift=2mm},boxed title style={colback=blue!45!black,boxrule=0pt,arc=1mm}}
+\newtcolorbox{conceptbox}{colback=teal!3!white,colframe=teal!45!black,fonttitle=\bfseries,title={Concept / Conceito},arc=1.2mm}
+\tikzset{link strand/.style={draw=blue!65!black,line width=1.45pt,line cap=round,line join=round},under strand/.style={draw=teal!65!black,line width=1.45pt,line cap=round,line join=round},crossing halo/.style={draw=white,line width=4.8pt,line cap=round,line join=round},move arrow/.style={-{Stealth[length=2.2mm]},draw=black!65,line width=0.8pt},map node/.style={draw=blue!45!black,fill=blue!3,rounded corners=1.2mm,minimum width=26mm,minimum height=8mm,align=center,font=\small,blur shadow={shadow blur steps=4,shadow xshift=0.5mm,shadow yshift=-0.5mm}}}
 \usepackage{caption}
 \usepackage{fancyhdr}
 \pagestyle{fancy}

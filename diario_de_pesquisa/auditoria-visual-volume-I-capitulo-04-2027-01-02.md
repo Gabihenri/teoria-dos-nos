@@ -1,7 +1,7 @@
 # Auditoria visual dedicada — Volume I, Capítulo 4
 
 **Data:** 02/01/2027  
-**Escopo:** todos os objetos visuais efetivamente incluídos no documento mestre LaTeX do Volume I nesta revisão.  
+**Escopo:** todos os objetos visuais efetivamente incluídos no documento mestre LaTeX da prova atual do Volume I. O `main.tex` inclui somente o Capítulo 4 nesta etapa; este inventário é completo para essa prova, não para os capítulos ainda não convertidos.  
 **Regra de entrada:** nenhum objeto visual pode ser publicado no livro sem inventário, conferência matemática, inspeção visual do PDF e classificação explícita.
 
 ## 1. Padrão visual editorial
@@ -32,8 +32,8 @@ Classificações:
 
 | ID | Cap. | Tipo | Código / arquivo-fonte | Exportação | Referência | Resultado |
 |---|---:|---|---|---|---|---|
-| ch04-fig-01-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | fig:generic-crossing | **CORRIGIR** — nova versão implementada; inspeção final pendente |
-| ch04-fig-02-chapter-map | 4 | Esquema conceitual TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:chapter-map | Vetor no PDF | fig:chapter-map | **CORRIGIR** — verificar legibilidade, fluxo e espaçamento |
+| ch04-fig-02-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | fig:generic-crossing | **CORRIGIR** — nova versão implementada; inspeção final pendente |
+| ch04-fig-01-chapter-map | 4 | Esquema conceitual TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:chapter-map | Vetor no PDF | fig:chapter-map | **CORRIGIR** — verificar legibilidade, fluxo e espaçamento |
 | ch04-tab-01-moves | 4 | Tabela comparativa | latex/volume-I/chapters/ch04-reidemeister-moves.tex, tab:move-comparison | Texto/vetor no PDF | tab:move-comparison | **CORRIGIR** — conferir largura, contraste e legenda |
 | ch04-box-01-regular-diagram | 4 | Caixa conceitual | latex/volume-I/chapters/ch04-reidemeister-moves.tex + preamble.tex | Texto/vetor no PDF | Sem número; conceito local | **CORRIGIR** — conferir quebra e contraste |
 | ch04-box-02-type-I | 4 | Caixa de lema | preamble.tex + lem:type-I | Texto/vetor no PDF | lem:type-I | **CORRIGIR** — conferir moldura, título e separação da prova |
@@ -49,8 +49,8 @@ A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. N
 
 | ID | Matemática | Cruzamentos | Vetor | Contraste | PT/EN + alt | Numeração/ref. | Consistência | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| ch04-fig-01-crossing | Conferir | Conferir | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
-| ch04-fig-02-chapter-map | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
+| ch04-fig-02-crossing | Conferir | Conferir | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
+| ch04-fig-01-chapter-map | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
 | ch04-tab-01-moves | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |
 | ch04-box-01-regular-diagram | Conferir | N/A | Conferir | Conferir | Sim | N/A | Conferir | CORRIGIR |
 | ch04-box-02-type-I | Conferir | N/A | Conferir | Conferir | Sim | Conferir | Conferir | CORRIGIR |

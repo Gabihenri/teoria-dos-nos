@@ -264,3 +264,8 @@ O workflow Pages `53243261341` concluiu com sucesso e gerou artefato; contudo, a
 ## Atualização científica — AH.7.886 (02/01/2027)
 
 A auditoria do predicado de contato em vértices identificou falsos positivos no critério legado baseado no produto escalar: há candidatos colineares fora do segmento finito que o critério aceitava. O censo usa agora a condição coordenada exata, com deduplicação de incidências que representam o mesmo ponto geométrico. A contagem de referência foi corrigida para quatro classes: AB=0, AC=2, BC=2. A alteração não relaxa as condições de verificação; cada evento continua obrigado a preservar um cruzamento nas células abertas adjacentes, e cada célula deve manter AB=AC=BC=1. A correção ainda aguarda CI nova e auditoria do resultado. **AH.886 não está homologada.** A AH.854 permanece não homologada, com os contatos de extremidade e as mudanças de estado ainda em investigação. Consulte o [relatório de reconciliação AH.886](../../diario_de_pesquisa/etapa-583cz3ah7-886-reconciliacao-predicado-contato-vertices-2027-01-02.md).
+
+
+## Atualização editorial — tabela do Capítulo 5 (02/01/2027)
+
+A tabela de comparação foi reorganizada em duas tabelas (dados estruturais; invariantes Alexander/Jones) para corrigir a compressão da coluna polinomial. A nova composição está **aguardando PDF recompilado e auditoria visual**. Não está aprovada nem integrada ao documento mestre. A inspeção anterior permanece registrada como CORRIGIR até a nova prova ser examinada.

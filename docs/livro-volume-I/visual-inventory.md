@@ -418,3 +418,13 @@ PDF `main.pdf` do artefato `18464306907`, 219 páginas. Foram inspecionadas em f
 **Correção aplicada:** no commit `56661776fd2e2e964bb89e09e3567315b160d846`, a tabela do capítulo 41 foi convertida de três larguras rígidas em `tabularx`, mantendo a primeira coluna controlada e distribuindo o espaço restante pelas duas colunas de texto. A correção é editorial e não altera conteúdo. **A nova versão ainda precisa ser recompilada e reinspecionada**; a classificação do build 330 permanece CORRIGIR até essa reconferência.
 
 Não foram encontrados esquemas gráficos/caixas adicionais a substituir nos capítulos 35–43. As classificações APROVADO são estritamente visuais e não homologam os resultados matemáticos.
+
+
+### Reconferência após correção — build 331
+
+O PDF do build 331 (run `53300706745`, artefato `18467345710`, 219 páginas) foi recompilado após a alteração de `tabular` para `tabularx`. A página física 201 foi renderizada e inspecionada novamente.
+
+- Capítulo 41, tabela “Levels and implications”, página física 201: **APROVADO**.
+- O cabeçalho da terceira coluna agora cabe sem hifenização no próprio cabeçalho; as três colunas permanecem dentro das margens, linhas horizontais completas, sem colisão ou sobreposição.
+- As quebras de palavras em células longas do corpo da tabela são tipográficas e legíveis; não comprometem a leitura.
+- A classificação CORRIGIR do build 330 fica encerrada para este item. A aprovação é visual, não uma homologação matemática.

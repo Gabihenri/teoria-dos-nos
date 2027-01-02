@@ -268,3 +268,5 @@ if __name__=="__main__":
 # Re-run: include isolating intervals in diagnostic output.
 
 # AH.7.894 exact incidence classifier rerun.
+
+# Re-run with explicit endpoint-incidence classification labels.

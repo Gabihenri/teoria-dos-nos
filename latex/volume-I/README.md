@@ -93,3 +93,10 @@ The successful run 53226441201 confirms that the smoke-test source compiles when
 
 
 Final CI 53226753380 passed. Artifact 18436806711 includes the 16-page main proof PDF and the 2-page English/Portuguese mathematical-environment smoke-test PDF, plus logs and the alt-text registry. The workflow now checks the smoke-test PDF at the working-directory output path, checks embedded fonts using the pdffonts embedding column, and requires generated bibliography and index files. PDF tagging/UA remains unfinished.
+
+
+## Reproducible final pipeline checkpoint — CI 53226831835
+
+The newer run 53226831835 (commit 043d0f9c51b207220ffeedbdd2b5f2f9d3b262ea) completed successfully after the smoke-test output path was aligned with the action working directory. Artifact 18436452878 contains the main proof PDF (16 pages), the English/Portuguese environment smoke-test PDF (2 pages), build logs, and the alt-text registry. The main PDF has page size 468 × 684 pt, all fonts embedded, and generated .bbl and .ind files. The smoke-test PDF compiled all declared English and Portuguese theorem environments, including proof/demonstration, and aligned mathematical expressions.
+
+This validates the technical build for the source revision tested. It does not approve the chapter's mathematical content, translation, bibliography, or figures. Both PDFs remain untagged (Tagged: no); PDF/UA and semantic alt-text tagging are still open.

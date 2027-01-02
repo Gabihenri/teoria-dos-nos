@@ -125,7 +125,7 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - [Capítulo 30, seção 30.183](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
 
 
-- [AH.7.678-C15 — Estrutura de cliques maximais dos grafos de adjacência](../../diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md) — CI aprovada; distinção combinatória finita, sem conclusão topológica.
+- [AH.7.678-C15 — Estrutura de cliques maximais dos grafos de adjacência](../diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md) — CI aprovada; distinção combinatória finita, sem conclusão topológica.
 
 
 ## Atualização AH.7.679-C15 — número cromático exato
@@ -151,7 +151,7 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - [AH.7.682-C15 — conectividade por vértices das componentes não triviais](../diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md) — conectividade 3 em ambas, com um único corte mínimo de três vértices em cada; CI aprovada.
 - [Capítulo 30, seção 30.188](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.
 
-- [AH.7.683-C15 — Estrutura dos separadores mínimos](../../diario_de_pesquisa/etapa-583cz3ah7-683-c15-estrutura-separadores-minimos-2027-01-01.md): certificação dos separadores únicos e das componentes residuais dos dois grafos.
+- [AH.7.683-C15 — Estrutura dos separadores mínimos](../diario_de_pesquisa/etapa-583cz3ah7-683-c15-estrutura-separadores-minimos-2027-01-01.md): certificação dos separadores únicos e das componentes residuais dos dois grafos.
 
 ## Atualização AH.7.684-C15 — conectividade por arestas
 
@@ -343,7 +343,7 @@ Foi implementado um gerador de candidatos da forma (P_i(t)=P_i(0)+t(P_i(1)-P_i(0
 
 As runs 2–7 concluíram como execuções de busca/diagnóstico; a run 7 (`53271567784`) antecede o classificador exato e não certifica candidatos. A família atual é restrita a (Q_i) constante em (t), portanto uma busca negativa não implicará inexistência de filmes com perturbações polinomiais gerais. Um eventual candidato aprovado ainda precisará da auditoria endpoint-inclusive, da ordem over/under e da certificação espacial completa. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
 
-[Diário AH.7.894 — parâmetros, método e resultados por candidato](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
+[Diário AH.7.894 — parâmetros, método e resultados por candidato](../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
 
 
 ### Resultado da primeira busca AH.7.894
@@ -358,7 +358,7 @@ A run 6 obteve intervalos racionais isoladores (multiplicidade 1) para o determi
 
 ## AH.7.894 — estado atualizado em 02/01/2027
 
-A run 7 (`53271567784`) foi confirmada como concluída com sucesso, mas executou a versão anterior ao classificador exato de incidência. Os seis candidatos permanecem sem certificação; os intervalos racionais isoladores da primeira falha estão no [diário AH.7.894](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
+A run 7 (`53271567784`) foi confirmada como concluída com sucesso, mas executou a versão anterior ao classificador exato de incidência. Os seis candidatos permanecem sem certificação; os intervalos racionais isoladores da primeira falha estão no [diário AH.7.894](../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
 
 O classificador algébrico foi integrado ao verificador e está sob nova CI (`53271957198` e execuções de commits subsequentes). Ele procura avaliar os outros três determinantes e os parâmetros de incidência na mesma raiz isolada. Ainda não se deve inferir contato geométrico apenas do primeiro determinante nulo. Nenhum candidato está aprovado. AH.854 não homologada; inexistência/minimalidade não demonstradas; `Wh(C15)` em aberto.
 

@@ -66,3 +66,6 @@ The chapter sample remains an authoring proof only. The proof-build must not be 
 ## CI path strategy correction — 2027-01-01
 
 The proof workflow now uses the documented \`work_in_root_file_dir: true\` input of \`xu-cheng/latex-action@v3\`, with the root file path specified from the checkout root as \`latex/volume-I/main.tex\`. This avoids relying on a manually injected \`-cd\` flag and asks the action to change to the root file's directory before invoking latexmk. This is the intended action-level directory mechanism; the workflow run and PDF artifact still require independent confirmation.
+
+
+The PDF font-embedding gate in the workflow checks column 4 (emb) of pdffonts output. Column 5 is the subset flag and is not the embedding indicator. This distinction was corrected in the workflow on 2027-01-01 (commit 632425134dec918be5bfddcf62f71f98fe04c0e7).

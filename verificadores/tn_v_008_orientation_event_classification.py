@@ -27,7 +27,7 @@ def main():
                   inc.inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
                   inc.inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
                   inc.inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
-                  inc.inv.orient_poly(q0[j+1],q1[j+1],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
+                  inc.inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
                 )
                 records.append((L,R,i,j,quartet)); polys.extend(quartet)
     roots,_=audit.root_groups(polys)
@@ -42,7 +42,7 @@ def main():
         active=[]
         for L,R,i,j,quartet in records:
             for n,p in enumerate(quartet):
-                if audit.has_root(p,group,lo,hi):
+                if any(audit.shared_root(p, q, max(lo, a), min(hi, b)) for q,a,b in group if max(lo,a)<=min(hi,b)):
                     sl,sr=sign_at(p,xl),sign_at(p,xr)
                     if sl*sr<0:
                         counts["sign_change"]+=1; by_pair[(L,R)]["sign_change"]+=1; typ="sign_change"

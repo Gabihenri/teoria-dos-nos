@@ -97,7 +97,11 @@ Este quadro não presume exigências específicas da Springer Nature ou da AMS. 
 
 
 
-**Atualização editorial — build 320 e Pages:** o build 320 compilou com sucesso no commit `4beb3854`; o artefato `18461242581` foi aberto e as páginas 33, 35 e 36 renderizadas para auditoria visual. A fonte foi ajustada novamente depois dessa prova. O gate Pages ainda falhou na run 5466 (`53288520774`): o HTML gerado contém tanto o título quanto a referência a C15, conforme inspeção do artefato de diagnóstico `18461992888`, mas a condição shell não passou. O teste foi simplificado novamente para procurar o slug ASCII `certificados-de-pesquisa` e o token `C15`; a run 5467 (`53288780172`) está em execução. Não há publicação live confirmada nesta rodada.
+**Atualização editorial — build 320 e Pages:** o build 320 compilou com sucesso no commit `4beb3854`; o artefato `18461242581` foi aberto e as páginas 33, 35 e 36 renderizadas para auditoria visual. A fonte foi ajustada novamente depois dessa prova. A auditoria do log da run 5468 (`53288836767`) localizou a asserção obsoleta que falhava: `grep -Fq '8/8 objetos aprovados quanto à composição visual' site/livro-volume-I/index.html`. O HTML servido/gerado já descrevia a auditoria real do build 320 — TN-V-008 aprovado, TN-V-006/009 e TN-V-007 ainda a corrigir — e não continha a frase histórica 8/8. As verificações de certificados (`site/indice-certificados/index.html`, slug `certificados-de-pesquisa` e `C15`) passaram no artefato 5466. Substituí a asserção obsoleta por três verificações alinhadas ao estado atual. A run 5470 (`53289223897`) está pendente no commit `724eb5c7`; ainda não há publicação confirmada.
+
+
+
+**Atualização de produção — 02/01/2027:** TN-V-006, TN-V-009 e TN-V-007 foram redesenhados no commit `218b356e`: cada cruzamento tem agora ramo inferior interrompido por lacuna explícita, ramo superior contínuo e seta de movimento; legendas PT/EN e alt text descrevem a convenção. Build LaTeX 324 (`53289184297`) está compilando esse commit. A auditoria visual das versões corrigidas depende do PDF 324 ou posterior; não extrapolar a aprovação do TN-V-008 no build 320.
 
 ## Próximo bloco de auditoria visual dedicada — build 311 ou posterior
 

@@ -79,3 +79,12 @@ Resultados individuais:
 **Interpretação limitada:** a busca não encontrou candidato que satisfaça o teste suficiente implementado. Como o primeiro determinante falha no mesmo par de segmentos em todos os candidatos, é necessário inspecionar a raiz e a incidência correspondente antes de concluir que a falha representa contato proibido, em vez de cruzamento projetado persistente ou condição de fronteira. Portanto, zero aprovados não equivale a seis filmes geometricamente inválidos. A CI passou como execução do algoritmo, não como aprovação matemática de candidato.
 
 Nenhuma conclusão de inexistência ou minimalidade é permitida. O critério será refinado para distinguir determinantes que definem um cruzamento projetado persistente dos determinantes cuja anulação produz contato degenerado.
+
+
+## 7. Auditoria do diagnóstico de raízes e nova correção
+
+As runs 4 e 5 (IDs `53271408427` e `53271419205`) concluíram com sucesso de execução, mas repetiram as seis reprovações e ainda imprimiram apenas a contagem de raízes, sem os intervalos isoladores. A revisão do código mostrou que a função `root_diagnostic` havia sido adicionada, mas seu resultado não estava conectado à mensagem `first_failure`. Portanto, não há ainda isolamento publicado da raiz comum.
+
+Corrigi a mensagem de falha para incluir os intervalos racionais isoladores e a multiplicidade retornados pelo SymPy. A run 6 foi disparada após essa correção (commit `72bd7cd6`); aguarda-se a saída para identificar a raiz e classificar a incidência. Esta correção é de diagnóstico, não altera os candidatos nem o critério matemático. O resultado negativo anterior continua restrito ao teste conservador.
+
+A execução Pages 5363 (`53271408442`, commit `dbf3f26b`) terminou com sucesso; ela contém o registro da busca e da primeira análise, mas antecede a correção de diagnóstico mais recente. Pages 5364, no commit `72bd7cd6`, está pendente.

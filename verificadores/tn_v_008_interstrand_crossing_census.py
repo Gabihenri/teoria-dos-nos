@@ -97,7 +97,14 @@ def main():
     roots,_=audit.root_groups(all_polys)
     # Only sample certified event-free gaps. Never sample inside an
     # isolating interval, because it contains the algebraic event itself.
-    cells=base.event_cells(roots)
+    cells=[]
+    left=sp.Rational(0)
+    for lo,hi,_ in roots:
+        if left<lo:
+            cells.append((left,lo,(left+lo)/2))
+        left=max(left,hi)
+    if left<1:
+        cells.append((left,sp.Rational(1),(left+1)/2))
     samples=[mid for _,__,mid in cells]
     cell_results=[cell_census(entries,t) for t in samples]
     expected={pair:1 for pair in PAIRS}

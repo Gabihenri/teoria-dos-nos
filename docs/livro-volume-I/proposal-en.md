@@ -35,7 +35,7 @@ The intended result is an advanced, research-oriented monograph with an accessib
 ## 4. Book type and format
 
 - Type: single-author scholarly monograph with textbook-style exposition and worked examples.
-- Planned extent: 43 consecutively numbered chapters, organized into Parts I–IV.
+- Current working structure: 43 consecutively numbered chapters, organized into Parts I–IV. A 217-page LaTeX proof PDF exists; page count and word count are provisional production measurements, not a final publisher extent.
 - Languages: English as the principal international edition; Portuguese as a complementary translation/adaptation.
 - Formats: print and digital, subject to the publisher's production plan.
 - Intended review: request independent external mathematical refereeing, in addition to the publisher's editorial assessment.
@@ -91,7 +91,7 @@ A final competitive analysis must verify editions, current availability, series 
 
 ## 10. Detailed table of contents and chapter status
 
-The chapter map is provisional. Chapters 1–32 have corresponding Markdown documents in the repository, but they are research/publication drafts rather than a completed publisher-ready manuscript. Chapters 33–43 are proposed and do not yet exist as chapter files. See chapter-map-pt.md for the full status audit.
+The chapter map remains provisional, but the earlier statement that Chapters 33–43 do not exist is obsolete. The repository now contains 43 numbered chapter sources in `latex/volume-I/chapters/` (plus one Chapter 5 table include file); the 217-page proof PDF compiles them. This is evidence of source existence and technical integration, not proof that every chapter is complete, independently reviewed, or publisher-ready. Chapters 33–34 are technical/editorial working chapters; Chapters 35–43 have LaTeX working sources and remain subject to mathematical, bibliographic, linguistic, and editorial review. The main source has 250 index macros across Chapters 1–43. The latest confirmed build 301 has 19 BibTeX entries processed with zero BibTeX warnings and no unresolved references/citations; this does not close the separate bibliography metadata review. See `diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md` and the current submission checklist.
 
 ### Part I — Foundations, diagrams, and classical examples
 
@@ -136,17 +136,17 @@ The chapter map is provisional. Chapters 1–32 have corresponding Markdown docu
 30. **The Integral Gluing Problem for Z[C15] and Its External Boundary.** Existing very large synthesis draft (approximately 291 kB). Not publication-ready: restructure into a readable chapter, move AH logs to a research supplement, audit the chain of dependencies, and keep the identification of the original geometric gluing and its Whitehead torsion explicitly open.
 31. **Arithmetic Orbits of Multipliers at Odd Orders.** Gives the arithmetic count of roots of a²=1 and sign orbits. Existing short draft; separate the general arithmetic theorem from topological conclusions that require case-specific proofs.
 32. **Whitehead Torsion of Self-Equivalences of L(21,1).** Develops the C21 example and its multiplier orbits. Existing short draft; add a complete chain-level derivation, references, and external verification.
-33. **Cyclic Group Rings and Cyclotomic Orders.** Proposed chapter: introduces Z[C_n], augmentation, cyclotomic decomposition, maximal orders, and the difference between rational and integral decompositions. Not yet written.
-34. **Whitehead Groups of Finite Cyclic Groups.** Proposed chapter: states the structural results needed for cyclic groups, explains units modulo trivial units, and carefully distinguishes general theorems from case-specific calculations. Not yet written.
-35. **Milnor Squares and Mayer–Vietoris in Algebraic K-Theory.** Proposed chapter: develops the pullback construction, the relevant exact sequence, and the limits of passing from units to K-groups. Not yet written.
-36. **Integral Unit Lattices and Exact Indices.** Proposed chapter: explains embeddings, regulators, saturation, Smith normal form, and how exact indices are certified. Not yet written.
-37. **Cellular Chain Maps for Lens Spaces.** Proposed chapter: sets up chain complexes over group rings and the algebraic data needed for torsion. Not yet written.
-38. **A Reproducible Method for Reidemeister and Whitehead Torsion.** Proposed chapter: presents a convention-controlled workflow for chain maps, bases, determinants, and torsion classes. Not yet written.
-39. **The C15 Case Study: Algebraic Results and the Topological Gap.** Proposed chapter: consolidates what is rigorously established in the auxiliary algebraic calculations and isolates what is still required to identify the original geometric gluing with the relevant algebraic model. Not yet written; must not claim C15 torsion is resolved.
-40. **The C21 Case Study and Comparison with C15.** Proposed chapter: presents the C21 computation as a separate case and compares only results supported by explicit maps and chain complexes. Not yet written.
-41. **Arithmetic Orbits Versus Topological Classification.** Proposed chapter: explains why congruence classes and multiplier orbits do not by themselves classify maps or determine torsion. Not yet written.
-42. **Limitations, Open Problems, and Verification Protocols.** Proposed chapter: collects unresolved topological identifications, source gaps, computational limits, and problems requiring independent proof. Not yet written.
-43. **Synthesis and Research Directions.** Proposed closing chapter: summarizes the route from diagrams to algebraic K-theory, states the proved results and open questions separately, and gives a roadmap for future volumes. Not yet written.
+33. **An Explicit Spatial Model for Reidemeister III.** Existing LaTeX working source: `ch33-explicit-spatial-reidemeister-iii.tex`. Technical synthesis of the spatial normal form, construction, and its declared scope; not released as an externally reviewed book chapter.
+34. **Geometric Correspondence Between the SVG and Reidemeister III.** Existing LaTeX working source: `ch34-svg-geometric-correspondence-reidemeister-iii.tex`. Audits SVG paths, marked-disk correspondences, and spatial-isotopy certificates while preserving the limitations of the computational census; not released as a final chapter.
+35. **Milnor Squares and Mayer–Vietoris Sequences in Algebraic K-Theory.** Existing LaTeX working source; develops the pullback construction and its limits, with claims scoped to the stated rings and exact sequences. Requires independent review.
+36. **Integral Unit Lattices and Exact Indices.** Existing LaTeX working source; treats embeddings, regulators, saturation, and finite-index quotients. Classical basis claims and computational certificates require source-level review.
+37. **Cellular Chain Maps for Lens Spaces.** Existing LaTeX working source; sets up chain complexes and map conventions. Topological realization limits are stated explicitly; external chain-level review remains necessary.
+38. **A Reproducible Method for Reidemeister and Whitehead Torsion.** Existing LaTeX working source; documents chain complexes, mapping cones, cancellations, and verification protocol. Requires independent mathematical and bibliographic review.
+39. **The C15 Case Study: Algebraic Results and the Topological Gap.** Existing LaTeX working source. It separates auxiliary algebraic models from the original geometric gluing; the topological identification and original Whitehead-torsion question remain open.
+40. **The C21 Case Study and Comparison with C15.** Existing LaTeX working source; keeps the C21 chain construction separate from C15 and limits comparisons to the documented maps and conventions.
+41. **Arithmetic Orbits Versus Topological Classification.** Existing LaTeX working source; distinguishes arithmetic orbit counts from homotopy and simple-homotopy classification.
+42. **Limitations, Open Problems, and Verification Protocols.** Existing LaTeX working source; records unresolved identifications, evidence levels, and limits of computational verification.
+43. **Volume I Synthesis and Research Directions.** Existing LaTeX working source; summarizes the book's route and separates established results from open questions. Requires final editorial synthesis and independent review.
 
 ## 11. Sample chapters proposed for review
 

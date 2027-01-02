@@ -49,3 +49,10 @@ Workflow: `.github/workflows/tn-v-008-rational-perturbation-search.yml`. Primeir
 - **Não inferido:** fracasso dos seis candidatos, se ocorrer, não prova inexistência de qualquer filme alternativo nem minimalidade dos 11 contatos.
 
 AH.854 continua **NÃO HOMOLOGADA**. Wh(C15) continua **EM ABERTO**.
+
+
+## 5. Primeira execução, correção estrutural e reexecução
+
+A run 1 (`53271054955`, commit `d2b6a6fd`) passou em instalação e compilação Python, mas falhou antes de testar candidatos: o gerador assumia o mesmo número de vértices nas três subdivisões. A saída revelou cardinalidades específicas por fio, portanto essa hipótese foi removida.
+
+A função `candidate_vectors` foi corrigida para receber uma cardinalidade independente por fio. A nova versão passou novamente por `py_compile`. As runs 2 (`53271160997`) e 3 (`53271171196`) estão executando a etapa algébrica de busca; ainda não há resultados por candidato. Nenhum candidato foi classificado como aprovado ou reprovado até a conclusão dessas execuções.

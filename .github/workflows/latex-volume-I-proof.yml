@@ -14,6 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Render mathematically generated cover and back cover
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          python3 scripts/cover_trefoil_T23.py
+          rsvg-convert -f pdf -o latex/volume-I/cover-approved-light.pdf docs/livro-volume-I/cover-approved-light.svg
+          rsvg-convert -f pdf -o latex/volume-I/back-cover-approved-light.pdf docs/livro-volume-I/back-cover-approved-light.svg
       - name: Compile book proof with LuaLaTeX, BibTeX and MakeIndex
         uses: xu-cheng/latex-action@v3
         with:

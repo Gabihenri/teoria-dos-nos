@@ -4,14 +4,14 @@ A estrutura LaTeX do Volume I foi iniciada em 01/01/2027. O projeto é uma **fon
 
 ## Estrutura no repositório
 
-- [Documento mestre](../../latex/volume-I/main.tex)
-- [Preâmbulo](../../latex/volume-I/preamble.tex)
-- [Pacote de macros do projeto](../../latex/volume-I/edutnbook.sty)
-- [Capítulo 4 — amostra integral](../../latex/volume-I/chapters/ch04-reidemeister-moves.tex)
-- [Bibliografia BibTeX auditada](../../latex/volume-I/references.bib)
-- [Registro de texto alternativo PT/EN](../../latex/volume-I/figures/alt-text.md)
-- [Instruções e decisões de compilação](../../latex/volume-I/README.md)
-- [Workflow de compilação e PDF de prova](../../.github/workflows/latex-volume-I-proof.yml)
+- [Documento mestre](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/main.tex)
+- [Preâmbulo](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/preamble.tex)
+- [Pacote de macros do projeto](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/edutnbook.sty)
+- [Capítulo 4 — amostra integral](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/chapters/ch04-reidemeister-moves.tex)
+- [Bibliografia BibTeX auditada](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/references.bib)
+- [Registro de texto alternativo PT/EN](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/figures/alt-text.md)
+- [Instruções e decisões de compilação](https://github.com/Gabihenri/teoria-dos-nos/blob/main/latex/volume-I/README.md)
+- [Workflow de compilação e PDF de prova](https://github.com/Gabihenri/teoria-dos-nos/blob/main/.github/workflows/latex-volume-I-proof.yml)
 
 ## Padrão tipográfico adotado provisoriamente
 
@@ -37,4 +37,4 @@ A bibliografia BibTeX inicial contém apenas três referências cujos metadados 
 - Decisão sobre classe, formato de corte, margens, estilo bibliográfico e índice finais, dependente da editora.
 - Decisões finais de escopo e edição linguística dependentes do autor.
 
-**Registro:** [Etapa editorial 020 — estrutura LaTeX do Volume I](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-020-estrutura-latex-volume-I-2027-01-01.md).
+**Registro:** [Etapa editorial 020 — estrutura LaTeX do Volume I](https://github.com/Gabihenri/teoria-dos-nos/blob/main/diario_de_pesquisa/etapa-editorial-livro-volume-I-020-estrutura-latex-volume-I-2027-01-01.md).

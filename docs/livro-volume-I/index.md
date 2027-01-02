@@ -96,7 +96,7 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - ISBN: [International ISBN Agency — assignment](https://www.isbn-international.org/content/isbn-assignment).
 - DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
 
-**Registro histórico:** CI 53157504247 e Pages 53157503881 são execuções históricas, não representam o estado atual. A homologação documental mais recente antes desta rodada foi CI 53183453388 e Pages 53183453340. Esta reconciliação atualiza o inventário para 34 capítulos existentes (01–34) e separa explicitamente os capítulos planejados 35–43. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.
+**Registro histórico:** CI 53157504247 e Pages 53157503881 são execuções históricas, não representam o estado atual. A homologação documental mais recente antes desta rodada foi CI 53183453388 e Pages 53183453340. **Snapshot histórico, superado:** a contagem de 34 capítulos e o planejamento 35–43 pertencem ao estado anterior à consolidação LaTeX de 43 capítulos. Não usar como status atual. A CI citada valida apenas consistência documental, não revisão científica externa nem aprovação de editora.
 
 - [Legendas bilíngues dos movimentos RI](reidemeister-I-captions-pt-en.md)
 - [Auditoria matemática atualizada do RI](reidemeister-math-audit.md)
@@ -118,17 +118,19 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 
 ## Reconciliação editorial — retomada de ciclo
 
-- Capítulos técnicos existentes: 01–34. Capítulos planejados ainda não criados: 35–43. A tabela acima substitui a antiga indicação global de que 33–43 não existiam.
+- **Histórico superado:** capítulos 01–34 existentes e 35–43 planejados. Estado atual no build 311: 43 fontes LaTeX, capítulos 01–43.
 - Auditoria 1–6: a descrição e o link estão em células distintas; não usar pipe de tabela Markdown para criar uma linha extra fora da tabela.
 - CI 53157504247: somente registro histórico. Não é a CI atual.
-- Capítulo 30: índice técnico atualizado até a seção 30.335/AH.829; conferir a sequência no próprio capítulo e no índice mestre.
+- **Histórico superado:** capítulo 30 até 30.335/AH.829. A fonte pública foi atualizada até a seção 30.337/AH.894; conferir a nova seção e as ressalvas em `docs/pesquisa/30-colagem-integral-fronteira-c15.md`.
 
 - [Retomada editorial 019 — reconciliação do Volume I e capítulo 30](../../diario_de_pesquisa/etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md)
 
 
-## Atualização de estado — 01/01/2027 (AH.848–879)
+## Arquivo histórico — atualização de estado 01/01/2027 (AH.848–879)
 
-A atualização abaixo substitui o registro anterior AH.844–847, que estava defasado. O inventário técnico do TN-V-008 foi avançado até AH.879, mas os certificados têm escopos diferentes e não devem ser somados como se formassem uma prova única.
+> Esta seção é um snapshot histórico, superado pelos registros AH.880–894. Não usar seus totais, conclusões ou status como estado atual.
+
+A atualização abaixo é um snapshot de 01/01/2027 e foi superada por AH.880–894. O inventário técnico do TN-V-008 foi avançado; os certificados mantêm escopos distintos e não devem ser somados como se formassem uma prova única.
 
 ### Síntese auditada da pesquisa AH
 
@@ -151,7 +153,7 @@ A atualização abaixo substitui o registro anterior AH.844–847, que estava de
 3. **Ainda não há correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem isotopia relativa à fronteira para o TN-V-008.** AH.858 é uma isotopia de uma candidata PL distinta, não identificada com o SVG; AH.871 são equivalências individuais de arcos; AH.879 é apenas uma obstrução ao isomorfismo planar marcado estrito.
 4. **A identificação topológica da colagem original C15 e a torção de Whitehead \\(\\mathrm{Wh}(C_{15})\\) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
 
-Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estão liberados para submissão editorial. Os capítulos 35–43 continuam planejados, sem arquivos-fonte. As traduções inglesas dos capítulos 4 e 5 permanecem rascunhos não liberados como amostras.
+**Snapshot histórico superado:** os capítulos 33–34 eram documentos parciais e 35–43 estavam planejados. Estado atual: 43 fontes LaTeX existem; liberação editorial/submissão continua pendente. As traduções inglesas dos capítulos 4 e 5 permanecem rascunhos não liberados como amostras.
 
 ### Registros e fontes de continuidade
 

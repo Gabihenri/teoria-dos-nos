@@ -1,0 +1,111 @@
+% Chapter 9 — working conversion from the audited source document.
+% The ribbon graph describes an abstract surface, not an embedding in R^3.
+\chapter{The Trefoil Seifert Surface: A Ribbon-Graph Model}
+\label{ch:trefoil-ribbon-seifert}
+
+\section{Scope and construction}
+Apply the oriented Seifert algorithm to the standard diagram of the trefoil.
+The smoothed diagram has two Seifert circles, and the three original
+crossings contribute three bands. The resulting abstract surface is
+represented by a thickening of the theta graph: two vertices joined by
+three parallel edges.
+
+This chapter audits the abstract ribbon surface, its boundary components,
+Euler characteristic, and genus. The ribbon graph alone does not provide
+coordinates for an embedding in $\mathbb R^3$ and does not identify the
+knot type of its boundary without the crossing decoration inherited from
+the original trefoil diagram.
+
+\section{Darts and permutations}
+Let the six darts be
+\[
+H=\{0,1,2,3,4,5\}.
+\]
+The fixed-point-free involution pairing the two darts of each band is
+\[
+\alpha=(0\ 3)(1\ 4)(2\ 5),
+\]
+and the cyclic order at the two vertex discs is
+\[
+\sigma=(0\ 1\ 2)(3\ 4\ 5).
+\]
+We use the boundary permutation
+\[
+\varphi=\sigma\circ\alpha,
+\]
+so the band-pairing involution is applied first, followed by the cyclic
+order at the vertex disc. Direct composition gives
+\[
+\varphi=(0\ 4\ 2\ 3\ 1\ 5).
+\]
+There is one cycle, hence the thickened ribbon graph has one boundary
+component:
+\[
+b=1.
+\]
+
+\section{Euler characteristic and genus}
+The ribbon surface retracts to the theta graph, which has $V=2$ vertices
+and $E=3$ edges. Therefore
+\[
+\chi=V-E=2-3=-1.
+\]
+For a compact, connected, orientable surface of genus $g$ with $b$
+boundary components,
+\[
+\chi=2-2g-b.
+\]
+Substituting $\chi=-1$ and $b=1$ yields
+\[
+-1=2-2g-1
+\quad\Longrightarrow\quad
+\boxed{g=1}.
+\]
+Thus the specified abstract ribbon surface is connected, orientable,
+has one boundary component, and has genus one.
+
+\section{Combinatorial audit table}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}l r X@{}}
+\hline
+Object & Value & Interpretation\\
+\hline
+Vertex discs & 2 & Seifert circles\\
+Bands / edges & 3 & One band per original crossing\\
+Darts & 6 & Two darts per band\\
+Cycles of $\sigma$ & 2 & Vertex discs\\
+Cycles of $\alpha$ & 3 & Band pairs\\
+Cycles of $\varphi$ & 1 & Boundary components\\
+Euler characteristic $\chi$ & $-1$ & $V-E=2-3$\\
+Genus $g$ & 1 & Connected orientable surface\\
+\hline
+\end{tabularx}
+\end{center}
+
+\section{What the model does and does not establish}
+The permutation calculation establishes the boundary-cycle count for the
+specified ribbon structure. The Euler characteristic and genus then
+follow exactly. The identification with the trefoil uses the oriented
+Seifert algorithm applied to the standard trefoil diagram, including its
+crossing data on the bands. The undecorated ribbon graph by itself records
+the topology of the abstract surface but does not determine the knot type
+of its boundary.
+
+This calculation does not construct a smooth or triangulated embedding
+of the surface in $\mathbb R^3$, certify an ambient isotopy from a
+numerically generated boundary curve to the trefoil, or independently
+prove minimality among all Seifert surfaces. Those are separate claims
+and are not made here.
+
+\section{Reproducible verifier}
+The script \texttt{simulacoes/superficie\_seifert\_trevo.py}
+implements the permutations, enumerates their cycles, and checks
+\[
+\operatorname{cyc}(\sigma)=2,\quad
+\operatorname{cyc}(\alpha)=3,\quad
+\operatorname{cyc}(\varphi)=1,\quad
+\chi=-1,\quad g=1.
+\]
+Its optional plot is a planar schematic of the theta graph, not an
+embedded Seifert surface or a knot diagram.

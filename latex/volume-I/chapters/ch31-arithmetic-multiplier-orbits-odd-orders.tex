@@ -1,0 +1,111 @@
+\chapter{Arithmetic Orbits of Multipliers for Odd Orders}
+\label{ch:arithmetic-multiplier-orbits-odd-orders}
+
+\section{From the $C_{15}$ case to the general arithmetic question}
+
+For a degree-$+1$ self-map parameter on $L(n,1)$, the arithmetic
+condition considered in the technical record is
+\[
+a^2\equiv1\pmod n.
+\]
+For $n=15$, its four solutions are $1,4,11,14$, grouped into
+two orbits under the sign involution $a\mapsto-a$:
+\[
+\{1,14\},\qquad \{4,11\}.
+\]
+The technical record AH.7.447--448 studies torsion for these
+particular orbits and reports different outcomes. The arithmetic
+count below is independent of those topological calculations:
+it counts the candidates but does not classify their Whitehead
+torsions.
+
+\section{Counting theorem}
+
+\textbf{Theorem.} Let $n>1$ be odd, with prime factorization
+\[
+n=\prod_{i=1}^{r}p_i^{e_i},
+\]
+where the $p_i$ are distinct odd primes. Then
+\[
+\#\{a\in\mathbb Z/n\mathbb Z:a^2\equiv1\pmod n\}=2^r.
+\]
+The involution $a\mapsto-a$ acts freely on this solution set.
+Consequently, the number of sign orbits is
+\[
+\boxed{2^{r-1}=2^{\omega(n)-1}.}
+\]
+
+\section{Proof}
+
+By the Chinese remainder theorem, the congruence
+$a^2\equiv1\pmod n$ is equivalent to the system
+\[
+a^2\equiv1\pmod{p_i^{e_i}},
+\qquad 1\leq i\leq r.
+\]
+For each odd prime power,
+\[
+(a-1)(a+1)\equiv0\pmod{p_i^{e_i}}.
+\]
+The two factors cannot both be divisible by $p_i$, since their
+difference is $2$ and $p_i$ is odd. Thus one factor is a
+$p_i$-adic unit, and the full power $p_i^{e_i}$ must divide
+the other. It follows that
+\[
+a\equiv1\quad\hbox{or}\quad -1\pmod{p_i^{e_i}}.
+\]
+There are exactly two choices for each of the $r$ prime-power
+factors. The Chinese remainder theorem therefore gives exactly
+$2^r$ solutions modulo $n$.
+
+Every solution is a unit modulo $n$. If a solution were fixed
+by the sign involution, then $a\equiv-a\pmod n$, so
+$2a\equiv0\pmod n$. Since $n$ is odd and $a$ is a unit, this
+is impossible. Every orbit has size two, proving the formula.
+
+\section{Examples}
+
+\[
+\begin{array}{c|c|c|c}
+n&\omega(n)&\text{roots}&\text{sign orbits}\\ \hline
+3&1&2&1\\
+5&1&2&1\\
+9&1&2&1\\
+15&2&4&2\\
+21&2&4&2\\
+35&2&4&2\\
+105&3&8&4
+\end{array}
+\]
+For $n=15=3\cdot5$, the local sign choices give
+$\{1,14\}$ and $\{4,11\}$ after identifying a choice with
+its simultaneous global sign reversal.
+
+\section{What the theorem does not say}
+
+The theorem is purely arithmetic. It does not determine the
+Reidemeister or Whitehead torsion of maps associated with the
+solutions, prove that different sign orbits have different
+torsions, or establish a general homeomorphism criterion
+$a=\pm1$. Such conclusions require case-specific constructions
+of maps and independent torsion calculations.
+
+The next proposed composite case in the technical programme is
+$n=21$. Before any general topological pattern is claimed, the
+corresponding maps, torsions, and equivalence classes must be
+constructed and compared.
+
+\section{Technical provenance and status}
+
+This chapter is an editorial conversion of
+\path{docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md},
+whose source points to AH.7.449. It preserves the separation
+between the proved arithmetic count and the topological
+interpretations recorded for the specific $C_{15}$ case.
+The technical record remains the primary source for the
+AH.7.447--448 torsion calculations and their hypotheses.
+
+\textbf{Editorial status: working chapter.} The counting theorem
+is proved here by the Chinese remainder theorem. The chapter
+makes no new claim about $\operatorname{Wh}(C_n)$ or about
+topological classification for general odd $n$.

@@ -120,3 +120,27 @@ jobs:
             diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
           if-no-files-found: error
           retention-days: 30
+
+  sample-en:
+    name: Compile English sample independently
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile selected English sample (Chapters 1--4 and 38)
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: sample-en.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Upload English sample proof and logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: volume-I-english-sample
+          path: |
+            latex/volume-I/sample-en.pdf
+            latex/volume-I/sample-en.log
+            latex/volume-I/sample-en.bbl
+          if-no-files-found: error
+          retention-days: 30

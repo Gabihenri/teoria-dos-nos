@@ -172,3 +172,7 @@ A versão corrigida ainda exige renderização e inspeção no PDF/site. A CI St
 ## 12. TN-V-003 — arcos locais alinhados aos círculos-base
 
 A terceira revisão substitui os arcos de sobrepassagem e as lacunas por arcos SVG de raio 155, calculados a partir dos ângulos dos pontos de interseção em cada círculo. Os pontos centrais são (600,185.5902849) e (600,354.4097151); as extremidades dos quatro arcos locais foram calculadas no mesmo raio 155. O desenho ainda requer renderização, inspeção visual e auditoria independente da convenção de sinais. Estado: **CORRIGIR / AGUARDAR INSPEÇÃO**.
+
+## 13. TN-T-005 — inspeção do primeiro PDF da tabela
+
+O artefato da CI 53236566753 compilou com sucesso, mas a inspeção visual do PDF revelou que as colunas Alexander e Jones estavam comprimidas e que as expressões matemáticas se aproximavam/mesclavam na leitura. Portanto, compilação verde não equivale a aprovação visual. A tabela foi reformatada com uma única coluna larga para os invariantes, separando Alexander e Jones em linhas dentro de cada célula. Estado: **CORRIGIR / REINSPECIONAR**.

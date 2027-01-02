@@ -30,6 +30,14 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Compile Chapter 5 comparison table fragment
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: tests/ch05-table-smoke.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Install PDF inspection utilities
         run: |
           sudo apt-get update
@@ -45,6 +53,7 @@ jobs:
           test -s latex/volume-I/main.bbl
           test -s latex/volume-I/main.ind
           test -s latex/volume-I/math-environments-smoke.pdf
+          test -s latex/volume-I/ch05-table-smoke.pdf
       - name: Upload proof PDF and build logs
         uses: actions/upload-artifact@v4
         with:
@@ -54,6 +63,8 @@ jobs:
             latex/volume-I/main.log
             latex/volume-I/math-environments-smoke.pdf
             latex/volume-I/math-environments-smoke.log
+            latex/volume-I/ch05-table-smoke.pdf
+            latex/volume-I/ch05-table-smoke.log
             latex/volume-I/figures/alt-text.md
             diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
           if-no-files-found: error

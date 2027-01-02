@@ -124,7 +124,7 @@ jobs:
           for pdf in main.pdf sample-en.pdf; do
             report="latex/volume-I/verapdf-reports/${pdf%.pdf}-ua2.xml"
             echo "::group::veraPDF PDF/UA-2: $pdf"
-            docker run --rm -v "$PWD/latex/volume-I:/data" verapdf/cli:1.30.4 -f ua2 --format xml "/data/$pdf" > "$report" 2> "latex/volume-I/verapdf-reports/${pdf%.pdf}.stderr"
+            docker run --rm -v "$PWD/latex/volume-I:/data" verapdf/cli:v1.30.2 -f ua2 --format xml "/data/$pdf" > "$report" 2> "latex/volume-I/verapdf-reports/${pdf%.pdf}.stderr"
             status=$?
             echo "veraPDF_EXIT_$pdf=$status"
             if [ "$status" -ne 0 ]; then

@@ -73,25 +73,27 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[under strand,very thick] (-1.55,0) .. controls (-.8,0) and (-.75,1.15) .. (0,1.15) .. controls (.9,1.15) and (1.15,.1) .. (.2,-.25);
-\draw[crossing halo,white,line width=5pt] (-.12,-.05)--(.28,.15);
-\draw[link strand,very thick] (-2,0)--(2,0);
-\draw[move arrow] (2.2,0)--(2.65,0);
+% Underpassing horizontal branch is split at the crossing; overpassing curl is continuous.
+\draw[under strand,very thick] (-2,0)--(-.16,0);
+\draw[under strand,very thick] (.16,0)--(2,0);
+\draw[link strand,very thick] (-.16,0) .. controls (-.75,.15) and (-.85,1.35) .. (0,1.35) .. controls (1.0,1.35) and (1.05,-.55) .. (.16,0);
+\draw[move arrow] (2.2,-.55)--(2.75,-.55);
 \end{tikzpicture}
-\bicaption{TN-V-006: movimento de Reidemeister I, com um curl e um cruzamento auto-projetado.}{TN-V-006: Reidemeister move I, with a curl and one projected self-crossing.}
-\alttext{A single strand forms a small curl and one projected self-crossing; the crossing is marked by a white underpass gap.}
+\bicaption{TN-V-006: Reidemeister I. O ramo horizontal passa por baixo e é interrompido no cruzamento; o ramo curvo passa por cima.}{TN-V-006: Reidemeister I. The horizontal branch passes underneath and is interrupted at the crossing; the curved branch passes over.}
+\alttext{A type-I curl with one crossing. The horizontal underpassing branch has a clear gap; the curved overpassing branch is continuous. An arrow indicates the local move.}
 \label{fig:tn-v-006}
 \end{figure}
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[under strand,very thick] (-1.55,0) .. controls (-.8,0) and (-.75,-1-.15) .. (0,-1-.15) .. controls (.9,-1-.15) and (-1-.15,.1) .. (.2,.25);
-\draw[crossing halo,white,line width=5pt] (-.12,.05)--(.28,-.15);
-\draw[link strand,very thick] (-2,0)--(2,0);
-\draw[move arrow] (2.2,0)--(2.65,0);
+% Mirror curl; the lower horizontal branch is split at the crossing.
+\draw[under strand,very thick] (-2,0)--(-.16,0);
+\draw[under strand,very thick] (.16,0)--(2,0);
+\draw[link strand,very thick] (-.16,0) .. controls (-.75,-.15) and (-.85,-1.35) .. (0,-1.35) .. controls (1.0,-1.35) and (1.05,.55) .. (.16,0);
+\draw[move arrow] (2.2,.55)--(2.75,.55);
 \end{tikzpicture}
-\bicaption{TN-V-009: variante espelhada do movimento de Reidemeister I, com orientação refletida.}{TN-V-009: mirror-image Reidemeister I move, with reflected orientation.}
-\alttext{A mirrored curl with one projected self-crossing; the underpassing branch is marked by a white gap.}
+\bicaption{TN-V-009: Reidemeister I espelhado. O ramo horizontal inferior no cruzamento é interrompido; o ramo curvo passa por cima.}{TN-V-009: Mirror-image Reidemeister I. The horizontal underpassing branch is interrupted at the crossing; the curved branch passes over.}
+\alttext{A mirrored type-I curl with one crossing. The underpassing horizontal branch has a clear gap and the curved overpassing branch is continuous.}
 \label{fig:tn-v-009}
 \end{figure}
 \begin{lemma}[Local preservation under Move I]
@@ -118,14 +120,15 @@ The type-II local configuration is illustrated in Figure~\ref{fig:tn-v-007}. The
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[under strand,very thick] (-2,-.85) .. controls (-1.2,-.85) and (-1.1,.85) .. (-.55,.85) .. controls (0,.85) and (.05,-.85) .. (.65,-.85) .. controls (1.2,-.85) and (1.25,.85) .. (2,.85);
-\draw[crossing halo,white,line width=5pt] (-.95,-.03)--(-.55,.03);
-\draw[crossing halo,white,line width=5pt] (.55,-.03)--(.95,.03);
+% Curved lower strand has explicit gaps at both crossings; horizontal strand is continuous overpass.
+\draw[under strand,very thick] (-2,-.9) .. controls (-1.2,-.9) and (-1.0,-.2) .. (-.82,-.10);
+\draw[under strand,very thick] (-.58,.10) .. controls (-.35,.25) and (-.20,.25) .. (0,0) .. controls (.20,-.25) and (.35,-.25) .. (.58,-.10);
+\draw[under strand,very thick] (.82,.10) .. controls (1.0,.2) and (1.2,.9) .. (2,.9);
 \draw[link strand,very thick] (-2,0)--(2,0);
-\draw[move arrow] (2.2,0)--(2.65,0);
+\draw[move arrow] (2.2,-.65)--(2.75,-.65);
 \end{tikzpicture}
-\bicaption{TN-V-007: movimento de Reidemeister II, com dois cruzamentos transversais de sinais opostos.}{TN-V-007: Reidemeister move II, with two transverse crossings of opposite signs.}
-\alttext{Two strands cross transversely at two distinct points. The horizontal strand passes over; the other strand is interrupted at both crossings.}
+\bicaption{TN-V-007: Reidemeister II. Dois cruzamentos transversais de sinais opostos; o ramo horizontal passa por cima em ambos.}{TN-V-007: Reidemeister II. Two transverse crossings of opposite signs; the horizontal branch passes over at both.}
+\alttext{Two distinct transverse crossings. The continuous horizontal branch passes over; the curved lower branch is visibly interrupted at both crossings. The move arrow indicates cancellation or creation.}
 \label{fig:tn-v-007}
 \end{figure}
 

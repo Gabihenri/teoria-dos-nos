@@ -157,6 +157,8 @@ jobs:
                   if href.startswith(("http://","https://","mailto:","tel:","javascript:","data:")): continue
                   target,sep,frag=href.partition("#")
                   target=unquote(target.split("?",1)[0])
+                  # Source-document links are not published as raw files.
+                  if target.endswith((".md", ".tex", ".bib")): continue
                   if target.startswith("/teoria-dos-nos/"): target=target[len("/teoria-dos-nos/"):]
                   elif target.startswith("/"): target=target.lstrip("/")
                   if target: dest=(root/target) if href.startswith("/") else (p.parent/target)

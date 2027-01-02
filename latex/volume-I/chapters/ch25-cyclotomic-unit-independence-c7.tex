@@ -45,8 +45,8 @@ D=\log(a_1)\log(a_3)-(\log(a_2))^2.
 \]
 A multiplicative relation $\alpha^m\beta^n=\pm1$ would give an integer linear relation between the columns of $M$. Thus $D\ne0$ proves multiplicative independence.
 
-\section{A rational certificate that $D<0$}
-We do not rely on floating-point approximations. The verifier \,\texttt{simulacoes/certificado\_independencia\_unidades.py} computes rational intervals for the logarithms using
+\section{\texorpdfstring{A rational certificate that $D<0$}{A rational certificate that D is negative}}
+We do not rely on floating-point approximations. The verifier \,\path{simulacoes/certificado_independencia_unidades.py} computes rational intervals for the logarithms using
 \[
 \log y=2\operatorname{artanh}\!\left(\frac{y-1}{y+1}\right)
 =2\sum_{j=0}^{N-1}\frac{z^{2j+1}}{2j+1}+R_N,

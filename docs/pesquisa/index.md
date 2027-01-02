@@ -344,3 +344,8 @@ Foi implementado um gerador de candidatos da forma (P_i(t)=P_i(0)+t(P_i(1)-P_i(0
 A execução AH.7.894 run 1 está em andamento; ainda não há resultados por candidato. A família atual é restrita a (Q_i) constante em (t), portanto uma busca negativa não implicará inexistência de filmes com perturbações polinomiais gerais. Um eventual candidato aprovado ainda precisará da auditoria endpoint-inclusive, da ordem over/under e da certificação espacial completa. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
 
 [Diário AH.7.894 — parâmetros, método e resultados por candidato](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
+
+
+### Resultado da primeira busca AH.7.894
+
+As duas execuções da busca limitada terminaram: seis candidatos racionais (nulo, alternado em duas escalas, linear e quadrático em duas escalas), zero aprovados pelo teste conservador. Cada candidato teve 2.284 polinômios de orientação examinados. Todos falharam primeiro no mesmo determinante do par AB, segmentos 1/0, que apresenta uma raiz em (0,1). Essa falha comum ainda precisa ser classificada geometricamente; pode ser uma condição ligada ao cruzamento projetado persistente, não necessariamente contato proibido. O resultado é apenas negativo para o critério suficiente desta busca finita. Não prova inexistência de filmes alternativos nem minimalidade dos 11 contatos. AH.854 continua não homologada; Wh(C15) permanece em aberto.

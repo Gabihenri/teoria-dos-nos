@@ -189,3 +189,8 @@ A revisão do workflow encontrou e corrigiu também o caminho do documento raiz:
 A CI 53226147676 compilou o Volume I de prova e o smoke test de ambientes matemáticos. O PDF de 16 páginas foi baixado e inspecionado: formato 6.5 × 9.5 in, fontes incorporadas, sumário, capítulo 4, equações, tabela bilíngue, bibliografia e índice presentes. Artefato: [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226147676/artifacts/18436600873). O PDF ainda informa Tagged: no; PDF/UA e marcação semântica continuam pendentes. O capítulo 4 é tradução inglesa de trabalho, não aprovado para submissão.
 
 A validação encontrou um parser incorreto de pdffonts e duplicação de ambientes portugueses, ambos corrigidos. O preâmbulo agora separa estilos plain, definition e remark para as famílias de ambientes PT/EN; o pacote edutnbook.sty mantém apenas macros editoriais. As CIs 53226441201 e 53226457543 estão verificando as correções mais recentes. Ver [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).
+
+
+### Aditamento — CI com preâmbulo PT/EN (02/01/2027)
+
+A CI 53226441201 (run 32) passou com o preâmbulo e os estilos de ambientes matemáticos PT/EN corrigidos; smoke test também passou. Artefato 18436442438: PDF de 16 páginas, fontes incorporadas, bibliografia e índice gerados. A CI 53226457543 falhou apenas no caminho de busca de preâmbulo do smoke test ao mudar para a pasta tests; workflow corrigido para usar working_directory=latex/volume-I e saída math-environments-smoke.pdf no diretório de trabalho. CI 53226753380 está em execução para validar o caminho/artefato corrigidos. PDF/UA segue pendente.

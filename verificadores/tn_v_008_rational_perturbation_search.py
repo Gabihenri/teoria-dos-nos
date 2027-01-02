@@ -5,8 +5,9 @@ Candidate family:
  P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t) Q_i,
  with rational constant Q_i and Q_i=0 at the six marked endpoints.
 The verifier uses exact rational polynomials and Sturm root counts on (0,1).
-It is deliberately conservative: any zero of an orientation determinant
-rejects a candidate, even if that zero might be geometrically harmless.
+Orientation roots are isolated exactly and classified by segment-parameter
+incidence. Supporting-line alignments with all endpoint parameters outside
+the closed segments are recorded as benign, not counted as failures.
 """
 from fractions import Fraction as Q
 from pathlib import Path
@@ -232,7 +233,11 @@ def classify_orientation_root(movie,left,right,i,j,k):
                 "inside_closed_segment":inside,"inside_open_segment":strict})
         hits=[x["point"] for x in endpoint_tests if x["inside_closed_segment"]]
         strict_hits=[x["point"] for x in endpoint_tests if x["inside_open_segment"]]
-        if strict_hits:
+        left_interior=[p for p in strict_hits if p in ("C","D")]
+        right_interior=[p for p in strict_hits if p in ("A","B")]
+        if left_interior and right_interior:
+            classification="segment-segment-contact";benign=False
+        elif strict_hits:
             classification="vertex-interior-segment-contact";benign=False
         elif hits:
             classification="vertex-endpoint-contact";benign=False
@@ -288,6 +293,10 @@ def audit_candidate(movie):
                 event={"kind":"consecutive-collinearity","strand":name,"vertex":i,
                        "classification":"consecutive-edge-degeneration","benign":False}
                 report["all_events"].append(event);report["failures"].append(event)
+    report["failure_counts"]={}
+    for event in report["failures"]:
+        category=event.get("classification","unclassified")
+        report["failure_counts"][category]=report["failure_counts"].get(category,0)+1
     report["first_failure"]=report["failures"][0] if report["failures"] else None
     report["benign_alignments"]=sum(1 for e in report["all_events"]
         if e.get("classification")=="supporting-line-alignment-outside-segments")
@@ -308,7 +317,8 @@ def main():
         report=audit_candidate(movie)
         print(f"CANDIDATE degree={degree} mode={mode} scale={scale} pass={report['pass']} "
               f"polynomials={report['orientation_polynomials']} "
-              f"root_free={report['root_free']} first_failure={report['first_failure']}")
+              f"root_free={report['root_free']} failures_by_type={report['failure_counts']} "
+              f"first_failure={report['first_failure']}")
         if report["pass"]: passed.append((degree,mode,scale,report))
     print("CANDIDATES_TESTED:",len(configs))
     print("CANDIDATES_PASSED:",len(passed))
@@ -328,7 +338,8 @@ def main():
         report=audit_candidate(build_movie(states,candidate_vectors(counts,scale,mode)))
         print(f"LEGACY mode={mode} scale={scale} pass={report['pass']} "
               f"events={len(report['all_events'])} benign={report['benign_alignments']} "
-              f"failures={len(report['failures'])} first_failure={report['first_failure']}")
+              f"failures={len(report['failures'])} failures_by_type={report['failure_counts']} "
+              f"first_failure={report['first_failure']}")
         legacy_passed+=int(report["pass"])
     print("LEGACY_CANDIDATES_TESTED:",len(legacy_configs))
     print("LEGACY_CANDIDATES_PASSED:",legacy_passed)
